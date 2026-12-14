@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25362d">
+  <title>立体故事屋 · 我的书架</title>
+  <script>
+    const target = new URL(new URLSearchParams(location.search).get('edit') === '1' ? './classic.html' : './immersive.html', location.href);
+    location.replace(target.href + location.search + location.hash);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=./immersive.html"></noscript>
+</head>
+<body style="background:#25362d"><a href="./immersive.html" style="color:#fff1cb">进入立体故事屋</a></body>
+</html>

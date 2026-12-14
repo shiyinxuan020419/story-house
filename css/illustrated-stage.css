@@ -1,0 +1,20 @@
+#immersive.is-illustrated #room-canvas {visibility:hidden}
+#illustrated-canvas {
+  touch-action:none;
+  background:
+    radial-gradient(ellipse at 42% 30%,#ffeab320 10%,#331e0d14 64%,#210e0c6e 100%),
+    repeating-linear-gradient(88deg,transparent 0 7px,#78452914 10px 11px,transparent 14px 18px),
+    repeating-linear-gradient(92deg,#7f442409 0 8px,#814b2117 9px 11px,transparent 13px 22px),
+    linear-gradient(100deg,#a56a42,#edbb79 34%,#d7a567 83%,#ad6338);
+}
+#immersive[data-illustration=shelf] #illustrated-canvas {
+  background:
+    radial-gradient(ellipse at 50% 30%,#e1d0932b,transparent 64%,#150b07a6 100%),
+    radial-gradient(ellipse at center,#ddbc7940 0 1px,transparent 1.7px) 0 0 / 31px 31px,
+    radial-gradient(ellipse at center,#ddbc7929 0 1.4px,transparent 2px) 15.5px 15.5px / 31px 31px,
+    repeating-linear-gradient(65deg,#cedd9810 0 1px,transparent 1px 5px),
+    linear-gradient(#1e4439,#375b47 58%,#213c32);
+}
+@media (max-aspect-ratio:899/1000) {
+  #immersive.is-illustrated .room-story:not(.is-expanded) {max-height:32dvh}
+}

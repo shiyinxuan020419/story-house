@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "title": "守株待兔",
+  "pages": [
+    {
+      "id": "cover",
+      "type": "cover",
+      "title": "守株待兔",
+      "text": "一只兔子，一截树桩，\n还有一位想等好运的农夫。",
+      "alt": "春日田野里，一只兔子朝树桩跑去，戴草帽的农夫扶着锄头站在田埂上。",
+      "image": "media/cover.webp",
+      "narration": "media/narration-100c2eb6fade7506394a0b07.mp3"
+    },
+    {
+      "id": "field",
+      "type": "story",
+      "title": "农夫种田",
+      "text": "从前，宋国有一位农夫。\n每天一早，他就扛着锄头去田里松土。风一吹，嫩绿的禾苗轻轻摇晃。",
+      "alt": "穿靛蓝衣服的农夫用木柄锄头在田间松土，一排排禾苗迎着春风。",
+      "image": "media/field.webp",
+      "narration": "media/narration-a4a15b80e4ba2a07a8c0248e.mp3"
+    },
+    {
+      "id": "rabbit",
+      "type": "story",
+      "title": "砰！",
+      "text": "一天，一只野兔嗖地从草丛里窜了出来。\n砰！它一头撞上田边的树桩，躺在草里一动也不动了。",
+      "alt": "野兔撞上树桩，几片叶子飞起来，田里的农夫惊讶地抬起头。",
+      "image": "media/rabbit.webp",
+      "narration": "media/narration-5a5f8994d69faee1c9800d84.mp3"
+    },
+    {
+      "id": "luck",
+      "type": "story",
+      "title": "捡到一只兔子",
+      "text": "农夫放下锄头，跑过去抱起兔子。\n他心想：「要是天天都有兔子撞上来，我就不用种田了！」",
+      "alt": "农夫抱着闭上眼睛的野兔，惊喜地看着它，锄头搁在旁边。",
+      "image": "media/luck.webp",
+      "narration": "media/narration-3362ca49c804221e066e5120.mp3"
+    },
+    {
+      "id": "waiting",
+      "type": "story",
+      "title": "等呀，等呀",
+      "text": "第二天，农夫把锄头搁在一边，坐在树桩旁等。\n太阳升起来，又落下去，田埂上连一对兔耳朵也没见着。",
+      "alt": "傍晚，农夫托着下巴坐在树桩旁，望着空空的田埂。",
+      "image": "media/waiting.webp",
+      "narration": "media/narration-f59c393c0118a0e9623b6f68.mp3"
+    },
+    {
+      "id": "weeds",
+      "type": "story",
+      "title": "草比禾苗还高",
+      "text": "一天又一天，树桩旁还是没有兔子。\n农夫身后的田里，杂草已经长得比禾苗还高了。",
+      "alt": "茂密的杂草盖过细小的禾苗，农夫还坐在树桩旁。",
+      "image": "media/weeds.webp",
+      "narration": "media/narration-0f2cf552731b20afc53d61d2.mp3"
+    },
+    {
+      "id": "harvest",
+      "type": "story",
+      "title": "秋天到了",
+      "text": "邻居们忙着捆金黄的稻谷，农夫却两手空空。\n他这才明白：上回捡到兔子只是碰巧，田里的庄稼还得靠自己种。",
+      "alt": "邻居在田里捆扎金黄的稻谷，农夫低头看着自己空空的双手。",
+      "image": "media/harvest.webp",
+      "narration": "media/narration-969c45de6daec945a1dc7851.mp3"
+    },
+    {
+      "id": "ending",
+      "type": "ending",
+      "title": "想一想",
+      "text": "如果你是农夫，明天会做什么？",
+      "alt": "清晨，农夫扛起锄头走上田埂，树桩旁长出了新叶。",
+      "image": "media/tomorrow.webp",
+      "narration": "media/narration-6dbf25cff3fd96bbbf9e2a8b.mp3"
+    }
+  ],
+  "music": "media/bgm-field.mp3"
+}

@@ -1,0 +1,7193 @@
+{
+  "locales": {
+    "zh": {
+      "label": "简体中文",
+      "title": "守株待兔",
+      "blurb": "一只兔子，一截树桩，还有一位想等好运的农夫。",
+      "pages": {
+        "cover": {
+          "title": "守株待兔",
+          "text": "一只兔子，一截树桩，\n还有一位想等好运的农夫。",
+          "narration": "book/media/narration-100c2eb6fade7506394a0b07.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.42,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.42,
+              "end": 1.14,
+              "from": 2,
+              "to": 4
+            },
+            {
+              "start": 1.29,
+              "end": 1.59,
+              "from": 5,
+              "to": 6
+            },
+            {
+              "start": 1.59,
+              "end": 1.83,
+              "from": 6,
+              "to": 7
+            },
+            {
+              "start": 1.83,
+              "end": 2.49,
+              "from": 7,
+              "to": 9
+            },
+            {
+              "start": 2.67,
+              "end": 3.12,
+              "from": 11,
+              "to": 13
+            },
+            {
+              "start": 3.12,
+              "end": 3.48,
+              "from": 13,
+              "to": 15
+            },
+            {
+              "start": 3.48,
+              "end": 3.72,
+              "from": 15,
+              "to": 16
+            },
+            {
+              "start": 3.72,
+              "end": 3.9,
+              "from": 16,
+              "to": 17
+            },
+            {
+              "start": 3.9,
+              "end": 4.35,
+              "from": 17,
+              "to": 19
+            },
+            {
+              "start": 4.35,
+              "end": 4.47,
+              "from": 19,
+              "to": 20
+            },
+            {
+              "start": 4.47,
+              "end": 5.1,
+              "from": 20,
+              "to": 22
+            }
+          ]
+        },
+        "field": {
+          "title": "农夫种田",
+          "text": "从前，宋国有一位农夫。\n每天一早，他就扛着锄头去田里松土。风一吹，嫩绿的禾苗轻轻摇晃。",
+          "narration": "book/media/narration-a4a15b80e4ba2a07a8c0248e.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.9,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 1.11,
+              "end": 1.77,
+              "from": 3,
+              "to": 5
+            },
+            {
+              "start": 1.77,
+              "end": 1.98,
+              "from": 5,
+              "to": 6
+            },
+            {
+              "start": 1.98,
+              "end": 2.22,
+              "from": 6,
+              "to": 8
+            },
+            {
+              "start": 2.22,
+              "end": 2.85,
+              "from": 8,
+              "to": 10
+            },
+            {
+              "start": 3.18,
+              "end": 3.69,
+              "from": 12,
+              "to": 14
+            },
+            {
+              "start": 3.69,
+              "end": 4.26,
+              "from": 14,
+              "to": 16
+            },
+            {
+              "start": 4.38,
+              "end": 4.77,
+              "from": 17,
+              "to": 19
+            },
+            {
+              "start": 4.77,
+              "end": 5.13,
+              "from": 19,
+              "to": 21
+            },
+            {
+              "start": 5.13,
+              "end": 5.76,
+              "from": 21,
+              "to": 23
+            },
+            {
+              "start": 5.85,
+              "end": 6.12,
+              "from": 23,
+              "to": 24
+            },
+            {
+              "start": 6.12,
+              "end": 6.54,
+              "from": 24,
+              "to": 26
+            },
+            {
+              "start": 6.54,
+              "end": 7.26,
+              "from": 26,
+              "to": 28
+            },
+            {
+              "start": 7.68,
+              "end": 8.01,
+              "from": 29,
+              "to": 30
+            },
+            {
+              "start": 8.01,
+              "end": 8.61,
+              "from": 30,
+              "to": 32
+            },
+            {
+              "start": 8.73,
+              "end": 9.27,
+              "from": 33,
+              "to": 35
+            },
+            {
+              "start": 9.27,
+              "end": 9.36,
+              "from": 35,
+              "to": 36
+            },
+            {
+              "start": 9.36,
+              "end": 10.02,
+              "from": 36,
+              "to": 38
+            },
+            {
+              "start": 10.02,
+              "end": 10.5,
+              "from": 38,
+              "to": 40
+            },
+            {
+              "start": 10.5,
+              "end": 11.13,
+              "from": 40,
+              "to": 42
+            }
+          ]
+        },
+        "rabbit": {
+          "title": "砰！",
+          "text": "一天，一只野兔嗖地从草丛里窜了出来。\n砰！它一头撞上田边的树桩，躺在草里一动也不动了。",
+          "narration": "book/media/narration-5a5f8994d69faee1c9800d84.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.27,
+              "from": 0,
+              "to": 1
+            },
+            {
+              "start": 0.27,
+              "end": 0.69,
+              "from": 1,
+              "to": 2
+            },
+            {
+              "start": 0.96,
+              "end": 1.35,
+              "from": 3,
+              "to": 5
+            },
+            {
+              "start": 1.35,
+              "end": 2.04,
+              "from": 5,
+              "to": 7
+            },
+            {
+              "start": 2.04,
+              "end": 2.49,
+              "from": 7,
+              "to": 8
+            },
+            {
+              "start": 2.49,
+              "end": 2.61,
+              "from": 8,
+              "to": 9
+            },
+            {
+              "start": 2.61,
+              "end": 2.82,
+              "from": 9,
+              "to": 10
+            },
+            {
+              "start": 2.82,
+              "end": 3.27,
+              "from": 10,
+              "to": 12
+            },
+            {
+              "start": 3.27,
+              "end": 3.42,
+              "from": 12,
+              "to": 13
+            },
+            {
+              "start": 3.42,
+              "end": 3.66,
+              "from": 13,
+              "to": 14
+            },
+            {
+              "start": 3.66,
+              "end": 3.78,
+              "from": 14,
+              "to": 15
+            },
+            {
+              "start": 3.78,
+              "end": 4.2,
+              "from": 15,
+              "to": 17
+            },
+            {
+              "start": 4.32,
+              "end": 4.8,
+              "from": 19,
+              "to": 20
+            },
+            {
+              "start": 5.28,
+              "end": 5.46,
+              "from": 21,
+              "to": 22
+            },
+            {
+              "start": 5.46,
+              "end": 5.94,
+              "from": 22,
+              "to": 24
+            },
+            {
+              "start": 5.94,
+              "end": 6.3,
+              "from": 24,
+              "to": 26
+            },
+            {
+              "start": 6.3,
+              "end": 6.75,
+              "from": 26,
+              "to": 28
+            },
+            {
+              "start": 6.75,
+              "end": 6.87,
+              "from": 28,
+              "to": 29
+            },
+            {
+              "start": 6.87,
+              "end": 7.41,
+              "from": 29,
+              "to": 31
+            },
+            {
+              "start": 7.56,
+              "end": 8.07,
+              "from": 32,
+              "to": 34
+            },
+            {
+              "start": 8.07,
+              "end": 8.61,
+              "from": 34,
+              "to": 36
+            },
+            {
+              "start": 8.61,
+              "end": 9.6,
+              "from": 36,
+              "to": 41
+            },
+            {
+              "start": 9.6,
+              "end": 9.84,
+              "from": 41,
+              "to": 42
+            }
+          ]
+        },
+        "luck": {
+          "title": "捡到一只兔子",
+          "text": "农夫放下锄头，跑过去抱起兔子。\n他心想：「要是天天都有兔子撞上来，我就不用种田了！」",
+          "narration": "book/media/narration-3362ca49c804221e066e5120.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.51,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.51,
+              "end": 0.9,
+              "from": 2,
+              "to": 4
+            },
+            {
+              "start": 0.9,
+              "end": 1.53,
+              "from": 4,
+              "to": 6
+            },
+            {
+              "start": 1.74,
+              "end": 2.49,
+              "from": 7,
+              "to": 10
+            },
+            {
+              "start": 2.49,
+              "end": 2.85,
+              "from": 10,
+              "to": 12
+            },
+            {
+              "start": 2.85,
+              "end": 3.45,
+              "from": 12,
+              "to": 14
+            },
+            {
+              "start": 3.72,
+              "end": 4.02,
+              "from": 16,
+              "to": 17
+            },
+            {
+              "start": 4.02,
+              "end": 4.65,
+              "from": 17,
+              "to": 19
+            },
+            {
+              "start": 4.92,
+              "end": 5.37,
+              "from": 21,
+              "to": 23
+            },
+            {
+              "start": 5.37,
+              "end": 5.85,
+              "from": 23,
+              "to": 25
+            },
+            {
+              "start": 5.85,
+              "end": 6.09,
+              "from": 25,
+              "to": 27
+            },
+            {
+              "start": 6.09,
+              "end": 6.39,
+              "from": 27,
+              "to": 29
+            },
+            {
+              "start": 6.39,
+              "end": 6.84,
+              "from": 29,
+              "to": 31
+            },
+            {
+              "start": 6.84,
+              "end": 7.08,
+              "from": 31,
+              "to": 32
+            },
+            {
+              "start": 7.17,
+              "end": 7.47,
+              "from": 33,
+              "to": 34
+            },
+            {
+              "start": 7.47,
+              "end": 7.62,
+              "from": 34,
+              "to": 35
+            },
+            {
+              "start": 7.62,
+              "end": 7.92,
+              "from": 35,
+              "to": 37
+            },
+            {
+              "start": 7.92,
+              "end": 8.37,
+              "from": 37,
+              "to": 39
+            },
+            {
+              "start": 8.37,
+              "end": 8.67,
+              "from": 39,
+              "to": 40
+            }
+          ]
+        },
+        "waiting": {
+          "title": "等呀，等呀",
+          "text": "第二天，农夫把锄头搁在一边，坐在树桩旁等。\n太阳升起来，又落下去，田埂上连一对兔耳朵也没见着。",
+          "narration": "book/media/narration-f59c393c0118a0e9623b6f68.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.87,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.99,
+              "end": 1.5,
+              "from": 4,
+              "to": 6
+            },
+            {
+              "start": 1.5,
+              "end": 1.68,
+              "from": 6,
+              "to": 7
+            },
+            {
+              "start": 1.68,
+              "end": 2.13,
+              "from": 7,
+              "to": 9
+            },
+            {
+              "start": 2.13,
+              "end": 2.43,
+              "from": 9,
+              "to": 11
+            },
+            {
+              "start": 2.43,
+              "end": 2.97,
+              "from": 11,
+              "to": 13
+            },
+            {
+              "start": 3.12,
+              "end": 3.51,
+              "from": 14,
+              "to": 16
+            },
+            {
+              "start": 3.51,
+              "end": 3.93,
+              "from": 16,
+              "to": 18
+            },
+            {
+              "start": 3.93,
+              "end": 4.2,
+              "from": 18,
+              "to": 19
+            },
+            {
+              "start": 4.2,
+              "end": 4.56,
+              "from": 19,
+              "to": 20
+            },
+            {
+              "start": 5.04,
+              "end": 5.49,
+              "from": 22,
+              "to": 24
+            },
+            {
+              "start": 5.49,
+              "end": 6.27,
+              "from": 24,
+              "to": 27
+            },
+            {
+              "start": 6.33,
+              "end": 6.63,
+              "from": 28,
+              "to": 29
+            },
+            {
+              "start": 6.63,
+              "end": 7.41,
+              "from": 29,
+              "to": 32
+            },
+            {
+              "start": 7.68,
+              "end": 8.28,
+              "from": 33,
+              "to": 35
+            },
+            {
+              "start": 8.28,
+              "end": 8.61,
+              "from": 35,
+              "to": 36
+            },
+            {
+              "start": 8.61,
+              "end": 8.82,
+              "from": 36,
+              "to": 37
+            },
+            {
+              "start": 8.82,
+              "end": 9.09,
+              "from": 37,
+              "to": 39
+            },
+            {
+              "start": 9.09,
+              "end": 9.3,
+              "from": 39,
+              "to": 40
+            },
+            {
+              "start": 9.3,
+              "end": 9.66,
+              "from": 40,
+              "to": 42
+            },
+            {
+              "start": 9.66,
+              "end": 9.81,
+              "from": 42,
+              "to": 43
+            },
+            {
+              "start": 9.81,
+              "end": 9.99,
+              "from": 43,
+              "to": 44
+            },
+            {
+              "start": 9.99,
+              "end": 10.62,
+              "from": 44,
+              "to": 46
+            }
+          ]
+        },
+        "weeds": {
+          "title": "草比禾苗还高",
+          "text": "一天又一天，树桩旁还是没有兔子。\n农夫身后的田里，杂草已经长得比禾苗还高了。",
+          "narration": "book/media/narration-0f2cf552731b20afc53d61d2.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 1.41,
+              "from": 0,
+              "to": 5
+            },
+            {
+              "start": 1.74,
+              "end": 2.37,
+              "from": 6,
+              "to": 8
+            },
+            {
+              "start": 2.37,
+              "end": 2.7,
+              "from": 8,
+              "to": 9
+            },
+            {
+              "start": 2.7,
+              "end": 3.18,
+              "from": 9,
+              "to": 11
+            },
+            {
+              "start": 3.18,
+              "end": 3.45,
+              "from": 11,
+              "to": 13
+            },
+            {
+              "start": 3.45,
+              "end": 4.05,
+              "from": 13,
+              "to": 15
+            },
+            {
+              "start": 4.56,
+              "end": 5.13,
+              "from": 17,
+              "to": 19
+            },
+            {
+              "start": 5.13,
+              "end": 5.55,
+              "from": 19,
+              "to": 21
+            },
+            {
+              "start": 5.55,
+              "end": 5.7,
+              "from": 21,
+              "to": 22
+            },
+            {
+              "start": 5.7,
+              "end": 6.33,
+              "from": 22,
+              "to": 24
+            },
+            {
+              "start": 6.48,
+              "end": 7.05,
+              "from": 25,
+              "to": 27
+            },
+            {
+              "start": 7.05,
+              "end": 7.32,
+              "from": 27,
+              "to": 29
+            },
+            {
+              "start": 7.32,
+              "end": 7.68,
+              "from": 29,
+              "to": 31
+            },
+            {
+              "start": 7.68,
+              "end": 7.83,
+              "from": 31,
+              "to": 32
+            },
+            {
+              "start": 7.83,
+              "end": 8.4,
+              "from": 32,
+              "to": 34
+            },
+            {
+              "start": 8.4,
+              "end": 8.91,
+              "from": 34,
+              "to": 36
+            },
+            {
+              "start": 8.91,
+              "end": 9.18,
+              "from": 36,
+              "to": 37
+            }
+          ]
+        },
+        "harvest": {
+          "title": "秋天到了",
+          "text": "邻居们忙着捆金黄的稻谷，农夫却两手空空。\n他这才明白：上回捡到兔子只是碰巧，田里的庄稼还得靠自己种。",
+          "narration": "book/media/narration-969c45de6daec945a1dc7851.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.54,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.54,
+              "end": 0.69,
+              "from": 2,
+              "to": 3
+            },
+            {
+              "start": 0.69,
+              "end": 1.05,
+              "from": 3,
+              "to": 5
+            },
+            {
+              "start": 1.05,
+              "end": 1.29,
+              "from": 5,
+              "to": 6
+            },
+            {
+              "start": 1.29,
+              "end": 1.77,
+              "from": 6,
+              "to": 8
+            },
+            {
+              "start": 1.77,
+              "end": 1.92,
+              "from": 8,
+              "to": 9
+            },
+            {
+              "start": 1.92,
+              "end": 2.55,
+              "from": 9,
+              "to": 11
+            },
+            {
+              "start": 2.88,
+              "end": 3.48,
+              "from": 12,
+              "to": 14
+            },
+            {
+              "start": 3.48,
+              "end": 3.69,
+              "from": 14,
+              "to": 15
+            },
+            {
+              "start": 3.69,
+              "end": 4.74,
+              "from": 15,
+              "to": 19
+            },
+            {
+              "start": 5.04,
+              "end": 5.28,
+              "from": 21,
+              "to": 22
+            },
+            {
+              "start": 5.28,
+              "end": 5.73,
+              "from": 22,
+              "to": 24
+            },
+            {
+              "start": 5.73,
+              "end": 6.27,
+              "from": 24,
+              "to": 26
+            },
+            {
+              "start": 6.54,
+              "end": 7.11,
+              "from": 27,
+              "to": 29
+            },
+            {
+              "start": 7.11,
+              "end": 7.47,
+              "from": 29,
+              "to": 31
+            },
+            {
+              "start": 7.47,
+              "end": 7.95,
+              "from": 31,
+              "to": 33
+            },
+            {
+              "start": 7.95,
+              "end": 8.22,
+              "from": 33,
+              "to": 35
+            },
+            {
+              "start": 8.22,
+              "end": 8.91,
+              "from": 35,
+              "to": 37
+            },
+            {
+              "start": 9.36,
+              "end": 9.81,
+              "from": 38,
+              "to": 40
+            },
+            {
+              "start": 9.81,
+              "end": 9.93,
+              "from": 40,
+              "to": 41
+            },
+            {
+              "start": 9.93,
+              "end": 10.5,
+              "from": 41,
+              "to": 43
+            },
+            {
+              "start": 10.5,
+              "end": 10.86,
+              "from": 43,
+              "to": 45
+            },
+            {
+              "start": 10.86,
+              "end": 11.46,
+              "from": 45,
+              "to": 48
+            },
+            {
+              "start": 11.46,
+              "end": 11.79,
+              "from": 48,
+              "to": 49
+            }
+          ]
+        },
+        "ending": {
+          "title": "想一想",
+          "text": "如果你是农夫，明天会做什么？",
+          "narration": "book/media/narration-6dbf25cff3fd96bbbf9e2a8b.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.42,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.42,
+              "end": 0.57,
+              "from": 2,
+              "to": 3
+            },
+            {
+              "start": 0.57,
+              "end": 0.72,
+              "from": 3,
+              "to": 4
+            },
+            {
+              "start": 0.72,
+              "end": 1.41,
+              "from": 4,
+              "to": 6
+            },
+            {
+              "start": 1.44,
+              "end": 1.92,
+              "from": 7,
+              "to": 9
+            },
+            {
+              "start": 1.92,
+              "end": 2.07,
+              "from": 9,
+              "to": 10
+            },
+            {
+              "start": 2.07,
+              "end": 2.73,
+              "from": 10,
+              "to": 13
+            }
+          ]
+        }
+      }
+    },
+    "en": {
+      "label": "English",
+      "title": "Waiting by the Stump",
+      "blurb": "A rabbit, a tree stump, and a farmer who hopes for another stroke of luck.",
+      "pages": {
+        "cover": {
+          "title": "Waiting by the Stump",
+          "text": "A rabbit, a tree stump,\nand a farmer who hopes for another stroke of luck.",
+          "narration": "immersive/media/en-page-cover.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.245,
+              "from": 0,
+              "to": 1
+            },
+            {
+              "start": 0.245,
+              "end": 0.915,
+              "from": 2,
+              "to": 8
+            },
+            {
+              "start": 1.115,
+              "end": 1.185,
+              "from": 10,
+              "to": 11
+            },
+            {
+              "start": 1.185,
+              "end": 1.535,
+              "from": 12,
+              "to": 16
+            },
+            {
+              "start": 1.535,
+              "end": 2.145,
+              "from": 17,
+              "to": 22
+            },
+            {
+              "start": 2.84,
+              "end": 2.955,
+              "from": 24,
+              "to": 27
+            },
+            {
+              "start": 2.955,
+              "end": 2.985,
+              "from": 28,
+              "to": 29
+            },
+            {
+              "start": 2.985,
+              "end": 3.165,
+              "from": 30,
+              "to": 36
+            },
+            {
+              "start": 3.165,
+              "end": 3.365,
+              "from": 37,
+              "to": 40
+            },
+            {
+              "start": 3.365,
+              "end": 3.765,
+              "from": 41,
+              "to": 46
+            },
+            {
+              "start": 3.765,
+              "end": 3.995,
+              "from": 47,
+              "to": 50
+            },
+            {
+              "start": 3.995,
+              "end": 4.475,
+              "from": 51,
+              "to": 58
+            },
+            {
+              "start": 4.475,
+              "end": 4.915,
+              "from": 59,
+              "to": 65
+            },
+            {
+              "start": 4.915,
+              "end": 5.095,
+              "from": 66,
+              "to": 68
+            },
+            {
+              "start": 5.095,
+              "end": 5.635,
+              "from": 69,
+              "to": 73
+            }
+          ]
+        },
+        "field": {
+          "title": "The Farmer at Work",
+          "text": "Long ago, a farmer lived in the land of Song.\nEvery morning he carried his hoe to the field to loosen the soil. In the breeze, the green rice seedlings swayed gently.",
+          "narration": "immersive/media/en-page-field.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.375,
+              "from": 0,
+              "to": 4
+            },
+            {
+              "start": 0.375,
+              "end": 0.865,
+              "from": 5,
+              "to": 8
+            },
+            {
+              "start": 1.165,
+              "end": 1.245,
+              "from": 10,
+              "to": 11
+            },
+            {
+              "start": 1.245,
+              "end": 1.875,
+              "from": 12,
+              "to": 18
+            },
+            {
+              "start": 1.875,
+              "end": 2.205,
+              "from": 19,
+              "to": 24
+            },
+            {
+              "start": 2.205,
+              "end": 2.365,
+              "from": 25,
+              "to": 27
+            },
+            {
+              "start": 2.365,
+              "end": 2.495,
+              "from": 28,
+              "to": 31
+            },
+            {
+              "start": 2.495,
+              "end": 2.865,
+              "from": 32,
+              "to": 36
+            },
+            {
+              "start": 2.865,
+              "end": 2.965,
+              "from": 37,
+              "to": 39
+            },
+            {
+              "start": 2.965,
+              "end": 3.565,
+              "from": 40,
+              "to": 44
+            },
+            {
+              "start": 5.255,
+              "end": 5.39,
+              "from": 46,
+              "to": 51
+            },
+            {
+              "start": 5.39,
+              "end": 5.57,
+              "from": 52,
+              "to": 59
+            },
+            {
+              "start": 5.57,
+              "end": 5.63,
+              "from": 60,
+              "to": 62
+            },
+            {
+              "start": 5.63,
+              "end": 5.78,
+              "from": 63,
+              "to": 70
+            },
+            {
+              "start": 5.78,
+              "end": 5.98,
+              "from": 71,
+              "to": 74
+            },
+            {
+              "start": 5.98,
+              "end": 6.33,
+              "from": 75,
+              "to": 78
+            },
+            {
+              "start": 6.33,
+              "end": 6.49,
+              "from": 79,
+              "to": 81
+            },
+            {
+              "start": 6.49,
+              "end": 6.6,
+              "from": 82,
+              "to": 85
+            },
+            {
+              "start": 6.6,
+              "end": 7.17,
+              "from": 86,
+              "to": 91
+            },
+            {
+              "start": 7.17,
+              "end": 7.33,
+              "from": 92,
+              "to": 94
+            },
+            {
+              "start": 7.33,
+              "end": 7.79,
+              "from": 95,
+              "to": 101
+            },
+            {
+              "start": 7.79,
+              "end": 7.88,
+              "from": 102,
+              "to": 105
+            },
+            {
+              "start": 7.88,
+              "end": 8.92,
+              "from": 106,
+              "to": 110
+            },
+            {
+              "start": 8.985,
+              "end": 9.185,
+              "from": 112,
+              "to": 114
+            },
+            {
+              "start": 9.185,
+              "end": 9.285,
+              "from": 115,
+              "to": 118
+            },
+            {
+              "start": 9.285,
+              "end": 9.955,
+              "from": 119,
+              "to": 125
+            },
+            {
+              "start": 10.255,
+              "end": 10.365,
+              "from": 127,
+              "to": 130
+            },
+            {
+              "start": 10.365,
+              "end": 10.865,
+              "from": 131,
+              "to": 136
+            },
+            {
+              "start": 10.865,
+              "end": 11.135,
+              "from": 137,
+              "to": 141
+            },
+            {
+              "start": 11.135,
+              "end": 11.815,
+              "from": 142,
+              "to": 151
+            },
+            {
+              "start": 11.815,
+              "end": 12.445,
+              "from": 152,
+              "to": 158
+            },
+            {
+              "start": 12.445,
+              "end": 12.995,
+              "from": 159,
+              "to": 165
+            }
+          ]
+        },
+        "rabbit": {
+          "title": "Thump!",
+          "text": "One day, a wild rabbit darted out of the grass.\nThump! It ran straight into a stump by the field and lay still in the grass.",
+          "narration": "immersive/media/en-page-rabbit.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.325,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.325,
+              "end": 0.765,
+              "from": 4,
+              "to": 7
+            },
+            {
+              "start": 1.035,
+              "end": 1.165,
+              "from": 9,
+              "to": 10
+            },
+            {
+              "start": 1.165,
+              "end": 1.695,
+              "from": 11,
+              "to": 15
+            },
+            {
+              "start": 1.695,
+              "end": 2.105,
+              "from": 16,
+              "to": 22
+            },
+            {
+              "start": 2.195,
+              "end": 2.645,
+              "from": 23,
+              "to": 29
+            },
+            {
+              "start": 2.645,
+              "end": 2.805,
+              "from": 30,
+              "to": 33
+            },
+            {
+              "start": 2.805,
+              "end": 2.925,
+              "from": 34,
+              "to": 36
+            },
+            {
+              "start": 2.925,
+              "end": 3.005,
+              "from": 37,
+              "to": 40
+            },
+            {
+              "start": 3.005,
+              "end": 3.665,
+              "from": 41,
+              "to": 46
+            },
+            {
+              "start": 5.255,
+              "end": 5.39,
+              "from": 48,
+              "to": 53
+            },
+            {
+              "start": 5.39,
+              "end": 5.45,
+              "from": 55,
+              "to": 57
+            },
+            {
+              "start": 5.45,
+              "end": 5.59,
+              "from": 58,
+              "to": 61
+            },
+            {
+              "start": 5.59,
+              "end": 6.1,
+              "from": 62,
+              "to": 70
+            },
+            {
+              "start": 6.1,
+              "end": 6.4,
+              "from": 71,
+              "to": 75
+            },
+            {
+              "start": 6.4,
+              "end": 6.45,
+              "from": 76,
+              "to": 77
+            },
+            {
+              "start": 6.45,
+              "end": 6.91,
+              "from": 78,
+              "to": 83
+            },
+            {
+              "start": 6.91,
+              "end": 7.08,
+              "from": 84,
+              "to": 86
+            },
+            {
+              "start": 7.08,
+              "end": 7.18,
+              "from": 87,
+              "to": 90
+            },
+            {
+              "start": 7.18,
+              "end": 7.77,
+              "from": 91,
+              "to": 96
+            },
+            {
+              "start": 7.8,
+              "end": 7.98,
+              "from": 97,
+              "to": 100
+            },
+            {
+              "start": 7.98,
+              "end": 8.21,
+              "from": 101,
+              "to": 104
+            },
+            {
+              "start": 8.21,
+              "end": 8.74,
+              "from": 105,
+              "to": 110
+            },
+            {
+              "start": 8.74,
+              "end": 8.85,
+              "from": 111,
+              "to": 113
+            },
+            {
+              "start": 8.85,
+              "end": 8.92,
+              "from": 114,
+              "to": 117
+            },
+            {
+              "start": 8.92,
+              "end": 9.57,
+              "from": 118,
+              "to": 123
+            }
+          ]
+        },
+        "luck": {
+          "title": "A Lucky Find",
+          "text": "The farmer put down his hoe, ran over, and picked up the rabbit.\n“If a rabbit ran into the stump every day,” he thought, “I could stop working in the field!”",
+          "narration": "immersive/media/en-page-luck.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.135,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.135,
+              "end": 0.645,
+              "from": 4,
+              "to": 10
+            },
+            {
+              "start": 0.645,
+              "end": 0.915,
+              "from": 11,
+              "to": 14
+            },
+            {
+              "start": 0.915,
+              "end": 1.175,
+              "from": 15,
+              "to": 19
+            },
+            {
+              "start": 1.175,
+              "end": 1.385,
+              "from": 20,
+              "to": 23
+            },
+            {
+              "start": 1.385,
+              "end": 1.875,
+              "from": 24,
+              "to": 27
+            },
+            {
+              "start": 2.105,
+              "end": 2.505,
+              "from": 29,
+              "to": 32
+            },
+            {
+              "start": 2.505,
+              "end": 3.025,
+              "from": 33,
+              "to": 37
+            },
+            {
+              "start": 3.165,
+              "end": 3.375,
+              "from": 39,
+              "to": 42
+            },
+            {
+              "start": 3.375,
+              "end": 3.745,
+              "from": 43,
+              "to": 49
+            },
+            {
+              "start": 3.745,
+              "end": 3.895,
+              "from": 50,
+              "to": 52
+            },
+            {
+              "start": 3.895,
+              "end": 4.035,
+              "from": 53,
+              "to": 56
+            },
+            {
+              "start": 4.035,
+              "end": 4.655,
+              "from": 57,
+              "to": 63
+            },
+            {
+              "start": 5.785,
+              "end": 5.845,
+              "from": 66,
+              "to": 68
+            },
+            {
+              "start": 5.845,
+              "end": 5.875,
+              "from": 69,
+              "to": 70
+            },
+            {
+              "start": 5.875,
+              "end": 6.025,
+              "from": 71,
+              "to": 77
+            },
+            {
+              "start": 6.025,
+              "end": 6.265,
+              "from": 78,
+              "to": 81
+            },
+            {
+              "start": 6.265,
+              "end": 6.495,
+              "from": 82,
+              "to": 86
+            },
+            {
+              "start": 6.495,
+              "end": 6.615,
+              "from": 87,
+              "to": 90
+            },
+            {
+              "start": 6.615,
+              "end": 7.065,
+              "from": 91,
+              "to": 96
+            },
+            {
+              "start": 7.115,
+              "end": 7.585,
+              "from": 97,
+              "to": 102
+            },
+            {
+              "start": 7.895,
+              "end": 7.925,
+              "from": 103,
+              "to": 106
+            },
+            {
+              "start": 8.255,
+              "end": 8.465,
+              "from": 109,
+              "to": 111
+            },
+            {
+              "start": 8.465,
+              "end": 8.495,
+              "from": 112,
+              "to": 119
+            },
+            {
+              "start": 9.385,
+              "end": 9.565,
+              "from": 122,
+              "to": 123
+            },
+            {
+              "start": 9.565,
+              "end": 9.765,
+              "from": 124,
+              "to": 129
+            },
+            {
+              "start": 9.765,
+              "end": 10.125,
+              "from": 130,
+              "to": 134
+            },
+            {
+              "start": 10.125,
+              "end": 10.575,
+              "from": 135,
+              "to": 142
+            },
+            {
+              "start": 10.575,
+              "end": 10.695,
+              "from": 143,
+              "to": 145
+            },
+            {
+              "start": 10.695,
+              "end": 10.795,
+              "from": 146,
+              "to": 149
+            },
+            {
+              "start": 11.525,
+              "end": 11.555,
+              "from": 150,
+              "to": 155
+            }
+          ]
+        },
+        "waiting": {
+          "title": "Waiting and Waiting",
+          "text": "The next day, the farmer set his hoe aside and sat by the stump.\nThe sun rose and set. He did not see so much as a pair of rabbit ears along the field path.",
+          "narration": "immersive/media/en-page-waiting.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.155,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.155,
+              "end": 0.565,
+              "from": 4,
+              "to": 8
+            },
+            {
+              "start": 0.565,
+              "end": 0.985,
+              "from": 9,
+              "to": 12
+            },
+            {
+              "start": 1.215,
+              "end": 1.315,
+              "from": 14,
+              "to": 17
+            },
+            {
+              "start": 1.315,
+              "end": 1.835,
+              "from": 18,
+              "to": 24
+            },
+            {
+              "start": 1.835,
+              "end": 2.085,
+              "from": 25,
+              "to": 28
+            },
+            {
+              "start": 2.085,
+              "end": 2.265,
+              "from": 29,
+              "to": 32
+            },
+            {
+              "start": 2.265,
+              "end": 2.525,
+              "from": 33,
+              "to": 36
+            },
+            {
+              "start": 2.525,
+              "end": 3.175,
+              "from": 37,
+              "to": 42
+            },
+            {
+              "start": 3.205,
+              "end": 3.365,
+              "from": 43,
+              "to": 46
+            },
+            {
+              "start": 3.365,
+              "end": 3.705,
+              "from": 47,
+              "to": 50
+            },
+            {
+              "start": 3.705,
+              "end": 3.875,
+              "from": 51,
+              "to": 53
+            },
+            {
+              "start": 3.875,
+              "end": 3.985,
+              "from": 54,
+              "to": 57
+            },
+            {
+              "start": 3.985,
+              "end": 4.585,
+              "from": 58,
+              "to": 63
+            },
+            {
+              "start": 5.64,
+              "end": 5.715,
+              "from": 65,
+              "to": 68
+            },
+            {
+              "start": 5.715,
+              "end": 5.805,
+              "from": 69,
+              "to": 72
+            },
+            {
+              "start": 5.805,
+              "end": 6.385,
+              "from": 73,
+              "to": 77
+            },
+            {
+              "start": 6.385,
+              "end": 6.565,
+              "from": 78,
+              "to": 81
+            },
+            {
+              "start": 6.565,
+              "end": 7.555,
+              "from": 82,
+              "to": 85
+            },
+            {
+              "start": 7.695,
+              "end": 7.865,
+              "from": 87,
+              "to": 89
+            },
+            {
+              "start": 7.865,
+              "end": 8.015,
+              "from": 90,
+              "to": 93
+            },
+            {
+              "start": 8.015,
+              "end": 8.295,
+              "from": 94,
+              "to": 97
+            },
+            {
+              "start": 8.295,
+              "end": 8.545,
+              "from": 98,
+              "to": 101
+            },
+            {
+              "start": 8.545,
+              "end": 8.885,
+              "from": 102,
+              "to": 104
+            },
+            {
+              "start": 8.885,
+              "end": 9.225,
+              "from": 105,
+              "to": 109
+            },
+            {
+              "start": 9.225,
+              "end": 9.365,
+              "from": 110,
+              "to": 112
+            },
+            {
+              "start": 9.365,
+              "end": 9.415,
+              "from": 113,
+              "to": 114
+            },
+            {
+              "start": 9.415,
+              "end": 9.765,
+              "from": 115,
+              "to": 119
+            },
+            {
+              "start": 9.765,
+              "end": 9.955,
+              "from": 120,
+              "to": 122
+            },
+            {
+              "start": 9.955,
+              "end": 10.385,
+              "from": 123,
+              "to": 129
+            },
+            {
+              "start": 10.385,
+              "end": 10.745,
+              "from": 130,
+              "to": 134
+            },
+            {
+              "start": 10.745,
+              "end": 11.095,
+              "from": 135,
+              "to": 140
+            },
+            {
+              "start": 11.095,
+              "end": 11.155,
+              "from": 141,
+              "to": 144
+            },
+            {
+              "start": 11.155,
+              "end": 11.575,
+              "from": 145,
+              "to": 150
+            },
+            {
+              "start": 11.575,
+              "end": 12.185,
+              "from": 151,
+              "to": 155
+            }
+          ]
+        },
+        "weeds": {
+          "title": "Weeds Take Over",
+          "text": "Day after day, no rabbit came near the stump.\nBehind the farmer, the weeds grew taller than the rice seedlings.",
+          "narration": "immersive/media/en-page-weeds.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.385,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.385,
+              "end": 0.755,
+              "from": 4,
+              "to": 9
+            },
+            {
+              "start": 0.755,
+              "end": 1.275,
+              "from": 10,
+              "to": 13
+            },
+            {
+              "start": 1.575,
+              "end": 2.005,
+              "from": 15,
+              "to": 17
+            },
+            {
+              "start": 2.005,
+              "end": 2.465,
+              "from": 18,
+              "to": 24
+            },
+            {
+              "start": 2.465,
+              "end": 2.755,
+              "from": 25,
+              "to": 29
+            },
+            {
+              "start": 2.755,
+              "end": 2.975,
+              "from": 30,
+              "to": 34
+            },
+            {
+              "start": 2.975,
+              "end": 3.085,
+              "from": 35,
+              "to": 38
+            },
+            {
+              "start": 3.085,
+              "end": 3.715,
+              "from": 39,
+              "to": 44
+            },
+            {
+              "start": 4.84,
+              "end": 5.055,
+              "from": 46,
+              "to": 52
+            },
+            {
+              "start": 5.055,
+              "end": 5.115,
+              "from": 53,
+              "to": 56
+            },
+            {
+              "start": 5.145,
+              "end": 5.475,
+              "from": 57,
+              "to": 63
+            },
+            {
+              "start": 5.665,
+              "end": 5.865,
+              "from": 65,
+              "to": 68
+            },
+            {
+              "start": 5.865,
+              "end": 6.285,
+              "from": 69,
+              "to": 74
+            },
+            {
+              "start": 6.285,
+              "end": 6.515,
+              "from": 75,
+              "to": 79
+            },
+            {
+              "start": 6.515,
+              "end": 7.155,
+              "from": 80,
+              "to": 86
+            },
+            {
+              "start": 7.155,
+              "end": 7.325,
+              "from": 87,
+              "to": 91
+            },
+            {
+              "start": 7.325,
+              "end": 7.435,
+              "from": 92,
+              "to": 95
+            },
+            {
+              "start": 7.435,
+              "end": 7.785,
+              "from": 96,
+              "to": 100
+            },
+            {
+              "start": 7.785,
+              "end": 8.555,
+              "from": 101,
+              "to": 110
+            }
+          ]
+        },
+        "harvest": {
+          "title": "Autumn Comes",
+          "text": "The neighbors tied up bundles of golden rice. The farmer had nothing to harvest.\nHe finally understood: finding the rabbit had been luck. If he wanted rice, he had to grow it himself.",
+          "narration": "immersive/media/en-page-harvest.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.145,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.145,
+              "end": 0.725,
+              "from": 4,
+              "to": 13
+            },
+            {
+              "start": 0.725,
+              "end": 1.085,
+              "from": 14,
+              "to": 18
+            },
+            {
+              "start": 1.085,
+              "end": 1.235,
+              "from": 19,
+              "to": 21
+            },
+            {
+              "start": 1.235,
+              "end": 1.865,
+              "from": 22,
+              "to": 29
+            },
+            {
+              "start": 1.865,
+              "end": 2.005,
+              "from": 30,
+              "to": 32
+            },
+            {
+              "start": 2.005,
+              "end": 2.495,
+              "from": 33,
+              "to": 39
+            },
+            {
+              "start": 2.495,
+              "end": 3.125,
+              "from": 40,
+              "to": 44
+            },
+            {
+              "start": 3.5,
+              "end": 3.605,
+              "from": 46,
+              "to": 49
+            },
+            {
+              "start": 3.605,
+              "end": 4.155,
+              "from": 50,
+              "to": 56
+            },
+            {
+              "start": 4.155,
+              "end": 4.445,
+              "from": 57,
+              "to": 60
+            },
+            {
+              "start": 4.445,
+              "end": 5.075,
+              "from": 61,
+              "to": 68
+            },
+            {
+              "start": 5.075,
+              "end": 5.195,
+              "from": 69,
+              "to": 71
+            },
+            {
+              "start": 5.195,
+              "end": 6.005,
+              "from": 72,
+              "to": 79
+            },
+            {
+              "start": 6.96,
+              "end": 7.035,
+              "from": 81,
+              "to": 83
+            },
+            {
+              "start": 7.575,
+              "end": 7.755,
+              "from": 84,
+              "to": 91
+            },
+            {
+              "start": 7.965,
+              "end": 7.995,
+              "from": 92,
+              "to": 102
+            },
+            {
+              "start": 8.235,
+              "end": 8.765,
+              "from": 104,
+              "to": 111
+            },
+            {
+              "start": 8.765,
+              "end": 8.935,
+              "from": 112,
+              "to": 115
+            },
+            {
+              "start": 8.935,
+              "end": 9.375,
+              "from": 116,
+              "to": 122
+            },
+            {
+              "start": 9.375,
+              "end": 9.575,
+              "from": 123,
+              "to": 126
+            },
+            {
+              "start": 9.575,
+              "end": 9.745,
+              "from": 127,
+              "to": 131
+            },
+            {
+              "start": 9.745,
+              "end": 10.395,
+              "from": 132,
+              "to": 136
+            },
+            {
+              "start": 10.605,
+              "end": 10.765,
+              "from": 138,
+              "to": 140
+            },
+            {
+              "start": 10.765,
+              "end": 10.895,
+              "from": 141,
+              "to": 143
+            },
+            {
+              "start": 10.895,
+              "end": 11.325,
+              "from": 144,
+              "to": 150
+            },
+            {
+              "start": 11.325,
+              "end": 12.005,
+              "from": 151,
+              "to": 155
+            },
+            {
+              "start": 12.055,
+              "end": 12.265,
+              "from": 157,
+              "to": 159
+            },
+            {
+              "start": 12.265,
+              "end": 12.525,
+              "from": 160,
+              "to": 163
+            },
+            {
+              "start": 12.525,
+              "end": 12.655,
+              "from": 164,
+              "to": 166
+            },
+            {
+              "start": 12.655,
+              "end": 12.965,
+              "from": 167,
+              "to": 171
+            },
+            {
+              "start": 12.965,
+              "end": 13.055,
+              "from": 172,
+              "to": 174
+            },
+            {
+              "start": 13.055,
+              "end": 13.745,
+              "from": 175,
+              "to": 182
+            }
+          ]
+        },
+        "ending": {
+          "title": "Think About It",
+          "text": "If you were the farmer, what would you do tomorrow?",
+          "narration": "immersive/media/en-page-ending.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.155,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.155,
+              "end": 0.315,
+              "from": 3,
+              "to": 6
+            },
+            {
+              "start": 0.315,
+              "end": 0.445,
+              "from": 7,
+              "to": 11
+            },
+            {
+              "start": 0.445,
+              "end": 0.545,
+              "from": 12,
+              "to": 15
+            },
+            {
+              "start": 0.545,
+              "end": 1.345,
+              "from": 16,
+              "to": 22
+            },
+            {
+              "start": 1.605,
+              "end": 1.865,
+              "from": 24,
+              "to": 28
+            },
+            {
+              "start": 1.865,
+              "end": 2.025,
+              "from": 29,
+              "to": 34
+            },
+            {
+              "start": 2.025,
+              "end": 2.135,
+              "from": 35,
+              "to": 38
+            },
+            {
+              "start": 2.135,
+              "end": 2.305,
+              "from": 39,
+              "to": 41
+            },
+            {
+              "start": 2.305,
+              "end": 2.835,
+              "from": 42,
+              "to": 50
+            }
+          ]
+        }
+      }
+    },
+    "fr": {
+      "label": "Français",
+      "title": "L’attente près de la souche",
+      "blurb": "Un lapin, une souche et un paysan qui espère avoir encore de la chance.",
+      "pages": {
+        "cover": {
+          "title": "L’attente près de la souche",
+          "text": "Un lapin, une souche\net un paysan qui espère avoir encore de la chance.",
+          "narration": "immersive/media/fr-page-cover.mp3",
+          "cues": [
+            {
+              "start": 0.08,
+              "end": 0.6,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.6,
+              "end": 0.68,
+              "from": 3,
+              "to": 8
+            },
+            {
+              "start": 1,
+              "end": 1.24,
+              "from": 10,
+              "to": 13
+            },
+            {
+              "start": 1.36,
+              "end": 1.72,
+              "from": 14,
+              "to": 20
+            },
+            {
+              "start": 2.04,
+              "end": 2.2,
+              "from": 21,
+              "to": 23
+            },
+            {
+              "start": 2.24,
+              "end": 2.4,
+              "from": 24,
+              "to": 26
+            },
+            {
+              "start": 2.44,
+              "end": 2.96,
+              "from": 27,
+              "to": 33
+            },
+            {
+              "start": 3.08,
+              "end": 3.2,
+              "from": 34,
+              "to": 37
+            },
+            {
+              "start": 3.24,
+              "end": 3.56,
+              "from": 38,
+              "to": 44
+            },
+            {
+              "start": 3.72,
+              "end": 3.92,
+              "from": 45,
+              "to": 50
+            },
+            {
+              "start": 3.96,
+              "end": 4.16,
+              "from": 51,
+              "to": 57
+            },
+            {
+              "start": 4.2,
+              "end": 4.36,
+              "from": 58,
+              "to": 60
+            },
+            {
+              "start": 4.36,
+              "end": 4.44,
+              "from": 61,
+              "to": 63
+            },
+            {
+              "start": 4.56,
+              "end": 4.68,
+              "from": 64,
+              "to": 70
+            }
+          ]
+        },
+        "field": {
+          "title": "Le paysan au travail",
+          "text": "Il y a longtemps, dans le pays de Song, vivait un paysan.\nChaque matin, il emportait sa houe au champ pour remuer la terre. Les jeunes pousses de riz se balançaient doucement au vent.",
+          "narration": "immersive/media/fr-page-field.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.2,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.2,
+              "end": 0.24,
+              "from": 3,
+              "to": 4
+            },
+            {
+              "start": 0.24,
+              "end": 0.32,
+              "from": 5,
+              "to": 6
+            },
+            {
+              "start": 0.36,
+              "end": 0.6,
+              "from": 7,
+              "to": 16
+            },
+            {
+              "start": 1.24,
+              "end": 1.44,
+              "from": 18,
+              "to": 22
+            },
+            {
+              "start": 1.44,
+              "end": 1.52,
+              "from": 23,
+              "to": 25
+            },
+            {
+              "start": 1.52,
+              "end": 1.76,
+              "from": 26,
+              "to": 30
+            },
+            {
+              "start": 1.76,
+              "end": 1.92,
+              "from": 31,
+              "to": 33
+            },
+            {
+              "start": 1.92,
+              "end": 2.96,
+              "from": 34,
+              "to": 38
+            },
+            {
+              "start": 2.96,
+              "end": 3.28,
+              "from": 40,
+              "to": 46
+            },
+            {
+              "start": 3.28,
+              "end": 3.4,
+              "from": 47,
+              "to": 49
+            },
+            {
+              "start": 3.44,
+              "end": 3.8,
+              "from": 50,
+              "to": 56
+            },
+            {
+              "start": 4.64,
+              "end": 5.08,
+              "from": 58,
+              "to": 64
+            },
+            {
+              "start": 5.08,
+              "end": 5.36,
+              "from": 65,
+              "to": 70
+            },
+            {
+              "start": 5.6,
+              "end": 5.8,
+              "from": 72,
+              "to": 74
+            },
+            {
+              "start": 5.96,
+              "end": 6.4,
+              "from": 75,
+              "to": 84
+            },
+            {
+              "start": 6.48,
+              "end": 6.64,
+              "from": 85,
+              "to": 87
+            },
+            {
+              "start": 6.76,
+              "end": 7,
+              "from": 88,
+              "to": 92
+            },
+            {
+              "start": 7.04,
+              "end": 7.16,
+              "from": 93,
+              "to": 95
+            },
+            {
+              "start": 7.24,
+              "end": 7.52,
+              "from": 96,
+              "to": 101
+            },
+            {
+              "start": 7.6,
+              "end": 7.76,
+              "from": 102,
+              "to": 106
+            },
+            {
+              "start": 7.8,
+              "end": 8.32,
+              "from": 107,
+              "to": 113
+            },
+            {
+              "start": 8.36,
+              "end": 8.44,
+              "from": 114,
+              "to": 116
+            },
+            {
+              "start": 8.44,
+              "end": 8.68,
+              "from": 117,
+              "to": 122
+            },
+            {
+              "start": 8.76,
+              "end": 9.68,
+              "from": 124,
+              "to": 127
+            },
+            {
+              "start": 9.72,
+              "end": 9.92,
+              "from": 128,
+              "to": 134
+            },
+            {
+              "start": 10.08,
+              "end": 10.4,
+              "from": 135,
+              "to": 142
+            },
+            {
+              "start": 10.44,
+              "end": 10.56,
+              "from": 143,
+              "to": 145
+            },
+            {
+              "start": 10.64,
+              "end": 10.96,
+              "from": 146,
+              "to": 149
+            },
+            {
+              "start": 10.96,
+              "end": 11.12,
+              "from": 150,
+              "to": 152
+            },
+            {
+              "start": 11.2,
+              "end": 11.88,
+              "from": 153,
+              "to": 164
+            },
+            {
+              "start": 11.88,
+              "end": 12.2,
+              "from": 165,
+              "to": 174
+            },
+            {
+              "start": 12.28,
+              "end": 12.44,
+              "from": 175,
+              "to": 177
+            },
+            {
+              "start": 12.48,
+              "end": 12.68,
+              "from": 178,
+              "to": 182
+            }
+          ]
+        },
+        "rabbit": {
+          "title": "Boum !",
+          "text": "Un jour, un lapin sauvage a bondi hors des herbes.\nBoum ! Il a heurté une souche au bord du champ et est resté immobile dans l’herbe.",
+          "narration": "immersive/media/fr-page-rabbit.mp3",
+          "cues": [
+            {
+              "start": 0.16,
+              "end": 0.24,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.24,
+              "end": 0.4,
+              "from": 3,
+              "to": 7
+            },
+            {
+              "start": 0.92,
+              "end": 1.08,
+              "from": 9,
+              "to": 11
+            },
+            {
+              "start": 1.12,
+              "end": 1.48,
+              "from": 12,
+              "to": 17
+            },
+            {
+              "start": 1.56,
+              "end": 1.92,
+              "from": 18,
+              "to": 25
+            },
+            {
+              "start": 2.08,
+              "end": 2.16,
+              "from": 26,
+              "to": 27
+            },
+            {
+              "start": 2.24,
+              "end": 2.6,
+              "from": 28,
+              "to": 33
+            },
+            {
+              "start": 2.76,
+              "end": 2.84,
+              "from": 34,
+              "to": 38
+            },
+            {
+              "start": 2.96,
+              "end": 3.08,
+              "from": 39,
+              "to": 42
+            },
+            {
+              "start": 3.16,
+              "end": 3.28,
+              "from": 43,
+              "to": 49
+            },
+            {
+              "start": 3.8,
+              "end": 4.2,
+              "from": 51,
+              "to": 55
+            },
+            {
+              "start": 4.56,
+              "end": 4.8,
+              "from": 58,
+              "to": 60
+            },
+            {
+              "start": 4.8,
+              "end": 4.92,
+              "from": 61,
+              "to": 62
+            },
+            {
+              "start": 5,
+              "end": 5.44,
+              "from": 63,
+              "to": 69
+            },
+            {
+              "start": 5.48,
+              "end": 5.6,
+              "from": 70,
+              "to": 73
+            },
+            {
+              "start": 5.68,
+              "end": 6.04,
+              "from": 74,
+              "to": 80
+            },
+            {
+              "start": 6.08,
+              "end": 6.2,
+              "from": 81,
+              "to": 83
+            },
+            {
+              "start": 6.24,
+              "end": 6.44,
+              "from": 84,
+              "to": 88
+            },
+            {
+              "start": 6.44,
+              "end": 6.56,
+              "from": 89,
+              "to": 91
+            },
+            {
+              "start": 6.64,
+              "end": 6.92,
+              "from": 92,
+              "to": 97
+            },
+            {
+              "start": 7.08,
+              "end": 7.16,
+              "from": 98,
+              "to": 100
+            },
+            {
+              "start": 7.16,
+              "end": 7.36,
+              "from": 101,
+              "to": 104
+            },
+            {
+              "start": 7.36,
+              "end": 7.72,
+              "from": 105,
+              "to": 110
+            },
+            {
+              "start": 7.88,
+              "end": 8.32,
+              "from": 111,
+              "to": 119
+            },
+            {
+              "start": 8.36,
+              "end": 8.48,
+              "from": 120,
+              "to": 124
+            },
+            {
+              "start": 8.48,
+              "end": 8.56,
+              "from": 125,
+              "to": 126
+            },
+            {
+              "start": 8.56,
+              "end": 8.88,
+              "from": 127,
+              "to": 132
+            }
+          ]
+        },
+        "luck": {
+          "title": "Une trouvaille par hasard",
+          "text": "Le paysan a posé sa houe, a couru vers le lapin et l’a ramassé.\n« Si un lapin se cogne chaque jour contre la souche, je pourrai arrêter de travailler au champ ! » a-t-il pensé.",
+          "narration": "immersive/media/fr-page-luck.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.04,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.16,
+              "end": 0.52,
+              "from": 3,
+              "to": 9
+            },
+            {
+              "start": 0.64,
+              "end": 0.76,
+              "from": 10,
+              "to": 11
+            },
+            {
+              "start": 0.8,
+              "end": 1,
+              "from": 12,
+              "to": 16
+            },
+            {
+              "start": 1.04,
+              "end": 1.16,
+              "from": 17,
+              "to": 19
+            },
+            {
+              "start": 1.28,
+              "end": 1.52,
+              "from": 20,
+              "to": 24
+            },
+            {
+              "start": 1.8,
+              "end": 1.92,
+              "from": 26,
+              "to": 27
+            },
+            {
+              "start": 2,
+              "end": 2.32,
+              "from": 28,
+              "to": 33
+            },
+            {
+              "start": 2.4,
+              "end": 2.52,
+              "from": 34,
+              "to": 38
+            },
+            {
+              "start": 2.52,
+              "end": 2.64,
+              "from": 39,
+              "to": 41
+            },
+            {
+              "start": 2.64,
+              "end": 3.04,
+              "from": 42,
+              "to": 47
+            },
+            {
+              "start": 3.12,
+              "end": 3.24,
+              "from": 48,
+              "to": 50
+            },
+            {
+              "start": 3.24,
+              "end": 3.4,
+              "from": 51,
+              "to": 52
+            },
+            {
+              "start": 3.4,
+              "end": 3.44,
+              "from": 53,
+              "to": 54
+            },
+            {
+              "start": 3.52,
+              "end": 3.92,
+              "from": 55,
+              "to": 62
+            },
+            {
+              "start": 4.52,
+              "end": 4.84,
+              "from": 66,
+              "to": 68
+            },
+            {
+              "start": 4.84,
+              "end": 4.96,
+              "from": 69,
+              "to": 71
+            },
+            {
+              "start": 5,
+              "end": 5.36,
+              "from": 72,
+              "to": 77
+            },
+            {
+              "start": 5.4,
+              "end": 5.52,
+              "from": 78,
+              "to": 80
+            },
+            {
+              "start": 5.56,
+              "end": 6,
+              "from": 81,
+              "to": 86
+            },
+            {
+              "start": 6.12,
+              "end": 6.32,
+              "from": 87,
+              "to": 93
+            },
+            {
+              "start": 6.32,
+              "end": 6.44,
+              "from": 94,
+              "to": 98
+            },
+            {
+              "start": 6.6,
+              "end": 6.8,
+              "from": 99,
+              "to": 105
+            },
+            {
+              "start": 6.84,
+              "end": 6.96,
+              "from": 106,
+              "to": 108
+            },
+            {
+              "start": 7.08,
+              "end": 7.52,
+              "from": 109,
+              "to": 115
+            },
+            {
+              "start": 7.88,
+              "end": 8.08,
+              "from": 117,
+              "to": 119
+            },
+            {
+              "start": 8.08,
+              "end": 8.32,
+              "from": 120,
+              "to": 127
+            },
+            {
+              "start": 8.36,
+              "end": 8.64,
+              "from": 128,
+              "to": 135
+            },
+            {
+              "start": 8.64,
+              "end": 8.8,
+              "from": 136,
+              "to": 138
+            },
+            {
+              "start": 8.8,
+              "end": 9.08,
+              "from": 139,
+              "to": 149
+            },
+            {
+              "start": 9.16,
+              "end": 9.28,
+              "from": 150,
+              "to": 152
+            },
+            {
+              "start": 9.44,
+              "end": 9.52,
+              "from": 153,
+              "to": 158
+            },
+            {
+              "start": 9.96,
+              "end": 10.32,
+              "from": 163,
+              "to": 169
+            },
+            {
+              "start": 10.44,
+              "end": 10.64,
+              "from": 170,
+              "to": 175
+            }
+          ]
+        },
+        "waiting": {
+          "title": "Il attend, il attend",
+          "text": "Le lendemain, le paysan a laissé sa houe de côté et s’est assis près de la souche.\nLe soleil s’est levé puis couché. Sur le sentier, il n’a même pas vu une paire d’oreilles de lapin.",
+          "narration": "immersive/media/fr-page-waiting.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.04,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.04,
+              "end": 0.48,
+              "from": 3,
+              "to": 12
+            },
+            {
+              "start": 0.76,
+              "end": 0.88,
+              "from": 14,
+              "to": 16
+            },
+            {
+              "start": 0.96,
+              "end": 1.48,
+              "from": 17,
+              "to": 23
+            },
+            {
+              "start": 1.56,
+              "end": 1.68,
+              "from": 24,
+              "to": 25
+            },
+            {
+              "start": 1.68,
+              "end": 1.92,
+              "from": 26,
+              "to": 32
+            },
+            {
+              "start": 1.96,
+              "end": 2.08,
+              "from": 33,
+              "to": 35
+            },
+            {
+              "start": 2.2,
+              "end": 2.36,
+              "from": 36,
+              "to": 40
+            },
+            {
+              "start": 2.44,
+              "end": 2.56,
+              "from": 41,
+              "to": 43
+            },
+            {
+              "start": 2.56,
+              "end": 2.84,
+              "from": 44,
+              "to": 48
+            },
+            {
+              "start": 3.04,
+              "end": 3.16,
+              "from": 49,
+              "to": 51
+            },
+            {
+              "start": 3.16,
+              "end": 3.2,
+              "from": 52,
+              "to": 53
+            },
+            {
+              "start": 3.2,
+              "end": 3.4,
+              "from": 54,
+              "to": 57
+            },
+            {
+              "start": 3.44,
+              "end": 3.68,
+              "from": 58,
+              "to": 63
+            },
+            {
+              "start": 3.76,
+              "end": 3.96,
+              "from": 64,
+              "to": 68
+            },
+            {
+              "start": 3.96,
+              "end": 4.04,
+              "from": 69,
+              "to": 71
+            },
+            {
+              "start": 4.04,
+              "end": 4.16,
+              "from": 72,
+              "to": 74
+            },
+            {
+              "start": 4.24,
+              "end": 4.52,
+              "from": 75,
+              "to": 81
+            },
+            {
+              "start": 4.572,
+              "end": 5.372,
+              "from": 83,
+              "to": 85
+            },
+            {
+              "start": 5.372,
+              "end": 5.652,
+              "from": 86,
+              "to": 92
+            },
+            {
+              "start": 5.772,
+              "end": 5.892,
+              "from": 93,
+              "to": 94
+            },
+            {
+              "start": 5.892,
+              "end": 5.932,
+              "from": 95,
+              "to": 98
+            },
+            {
+              "start": 6.052,
+              "end": 6.412,
+              "from": 99,
+              "to": 103
+            },
+            {
+              "start": 6.572,
+              "end": 6.732,
+              "from": 104,
+              "to": 108
+            },
+            {
+              "start": 6.852,
+              "end": 7.172,
+              "from": 109,
+              "to": 115
+            },
+            {
+              "start": 7.742,
+              "end": 8.022,
+              "from": 117,
+              "to": 120
+            },
+            {
+              "start": 8.022,
+              "end": 8.142,
+              "from": 121,
+              "to": 123
+            },
+            {
+              "start": 8.262,
+              "end": 8.742,
+              "from": 124,
+              "to": 131
+            },
+            {
+              "start": 9.142,
+              "end": 9.222,
+              "from": 133,
+              "to": 135
+            },
+            {
+              "start": 9.222,
+              "end": 9.502,
+              "from": 136,
+              "to": 137
+            },
+            {
+              "start": 9.502,
+              "end": 9.542,
+              "from": 138,
+              "to": 139
+            },
+            {
+              "start": 9.542,
+              "end": 9.702,
+              "from": 140,
+              "to": 144
+            },
+            {
+              "start": 9.702,
+              "end": 9.822,
+              "from": 145,
+              "to": 148
+            },
+            {
+              "start": 9.862,
+              "end": 10.022,
+              "from": 149,
+              "to": 151
+            },
+            {
+              "start": 10.062,
+              "end": 10.222,
+              "from": 152,
+              "to": 155
+            },
+            {
+              "start": 10.302,
+              "end": 10.382,
+              "from": 156,
+              "to": 161
+            },
+            {
+              "start": 10.462,
+              "end": 10.662,
+              "from": 162,
+              "to": 163
+            },
+            {
+              "start": 10.662,
+              "end": 11.062,
+              "from": 164,
+              "to": 172
+            },
+            {
+              "start": 11.062,
+              "end": 11.182,
+              "from": 173,
+              "to": 175
+            },
+            {
+              "start": 11.182,
+              "end": 11.382,
+              "from": 176,
+              "to": 181
+            }
+          ]
+        },
+        "weeds": {
+          "title": "Les mauvaises herbes grandissent",
+          "text": "Les jours ont passé. Toujours pas de lapin près de la souche.\nDerrière le paysan, les mauvaises herbes sont devenues plus hautes que les pousses de riz.",
+          "narration": "immersive/media/fr-page-weeds.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.56,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.56,
+              "end": 0.6,
+              "from": 4,
+              "to": 9
+            },
+            {
+              "start": 0.6,
+              "end": 0.64,
+              "from": 10,
+              "to": 13
+            },
+            {
+              "start": 0.72,
+              "end": 0.96,
+              "from": 14,
+              "to": 19
+            },
+            {
+              "start": 1.64,
+              "end": 2,
+              "from": 21,
+              "to": 29
+            },
+            {
+              "start": 2,
+              "end": 2.2,
+              "from": 30,
+              "to": 33
+            },
+            {
+              "start": 2.2,
+              "end": 2.36,
+              "from": 34,
+              "to": 36
+            },
+            {
+              "start": 2.44,
+              "end": 2.76,
+              "from": 37,
+              "to": 42
+            },
+            {
+              "start": 2.92,
+              "end": 3.08,
+              "from": 43,
+              "to": 47
+            },
+            {
+              "start": 3.08,
+              "end": 3.2,
+              "from": 48,
+              "to": 50
+            },
+            {
+              "start": 3.2,
+              "end": 3.28,
+              "from": 51,
+              "to": 53
+            },
+            {
+              "start": 3.36,
+              "end": 3.6,
+              "from": 54,
+              "to": 60
+            },
+            {
+              "start": 4.412,
+              "end": 4.772,
+              "from": 62,
+              "to": 70
+            },
+            {
+              "start": 4.772,
+              "end": 4.892,
+              "from": 71,
+              "to": 73
+            },
+            {
+              "start": 4.972,
+              "end": 5.532,
+              "from": 74,
+              "to": 80
+            },
+            {
+              "start": 5.772,
+              "end": 5.932,
+              "from": 82,
+              "to": 85
+            },
+            {
+              "start": 5.972,
+              "end": 6.252,
+              "from": 86,
+              "to": 95
+            },
+            {
+              "start": 6.372,
+              "end": 6.772,
+              "from": 96,
+              "to": 102
+            },
+            {
+              "start": 6.892,
+              "end": 7.012,
+              "from": 103,
+              "to": 107
+            },
+            {
+              "start": 7.052,
+              "end": 7.292,
+              "from": 108,
+              "to": 116
+            },
+            {
+              "start": 7.372,
+              "end": 7.532,
+              "from": 117,
+              "to": 121
+            },
+            {
+              "start": 7.572,
+              "end": 7.892,
+              "from": 122,
+              "to": 128
+            },
+            {
+              "start": 7.932,
+              "end": 8.052,
+              "from": 129,
+              "to": 132
+            },
+            {
+              "start": 8.052,
+              "end": 8.212,
+              "from": 133,
+              "to": 136
+            },
+            {
+              "start": 8.332,
+              "end": 8.612,
+              "from": 137,
+              "to": 144
+            },
+            {
+              "start": 8.652,
+              "end": 8.772,
+              "from": 145,
+              "to": 147
+            },
+            {
+              "start": 8.812,
+              "end": 8.892,
+              "from": 148,
+              "to": 151
+            }
+          ]
+        },
+        "harvest": {
+          "title": "L’automne arrive",
+          "text": "Ses voisins attachaient des gerbes de riz doré. Le paysan n’avait rien à récolter.\nIl a enfin compris : il avait trouvé le lapin par hasard. Pour avoir du riz, il fallait le cultiver lui-même.",
+          "narration": "immersive/media/fr-page-harvest.mp3",
+          "cues": [
+            {
+              "start": 0.08,
+              "end": 0.16,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.16,
+              "end": 0.4,
+              "from": 4,
+              "to": 11
+            },
+            {
+              "start": 0.56,
+              "end": 1.12,
+              "from": 12,
+              "to": 23
+            },
+            {
+              "start": 1.12,
+              "end": 1.2,
+              "from": 24,
+              "to": 27
+            },
+            {
+              "start": 1.28,
+              "end": 1.68,
+              "from": 28,
+              "to": 34
+            },
+            {
+              "start": 1.68,
+              "end": 1.8,
+              "from": 35,
+              "to": 37
+            },
+            {
+              "start": 1.88,
+              "end": 1.96,
+              "from": 38,
+              "to": 41
+            },
+            {
+              "start": 2.16,
+              "end": 2.4,
+              "from": 42,
+              "to": 46
+            },
+            {
+              "start": 3,
+              "end": 3.28,
+              "from": 48,
+              "to": 50
+            },
+            {
+              "start": 3.36,
+              "end": 3.84,
+              "from": 51,
+              "to": 57
+            },
+            {
+              "start": 3.84,
+              "end": 3.88,
+              "from": 58,
+              "to": 59
+            },
+            {
+              "start": 4.08,
+              "end": 4.28,
+              "from": 60,
+              "to": 65
+            },
+            {
+              "start": 4.32,
+              "end": 4.48,
+              "from": 66,
+              "to": 70
+            },
+            {
+              "start": 4.48,
+              "end": 4.64,
+              "from": 71,
+              "to": 72
+            },
+            {
+              "start": 4.64,
+              "end": 5.12,
+              "from": 73,
+              "to": 81
+            },
+            {
+              "start": 5.6,
+              "end": 6.36,
+              "from": 83,
+              "to": 85
+            },
+            {
+              "start": 6.36,
+              "end": 6.4,
+              "from": 86,
+              "to": 87
+            },
+            {
+              "start": 6.4,
+              "end": 6.44,
+              "from": 88,
+              "to": 93
+            },
+            {
+              "start": 6.56,
+              "end": 6.92,
+              "from": 94,
+              "to": 101
+            },
+            {
+              "start": 7.56,
+              "end": 7.72,
+              "from": 104,
+              "to": 106
+            },
+            {
+              "start": 7.76,
+              "end": 7.92,
+              "from": 107,
+              "to": 112
+            },
+            {
+              "start": 7.96,
+              "end": 8.16,
+              "from": 113,
+              "to": 119
+            },
+            {
+              "start": 8.2,
+              "end": 8.32,
+              "from": 120,
+              "to": 122
+            },
+            {
+              "start": 8.36,
+              "end": 8.72,
+              "from": 123,
+              "to": 128
+            },
+            {
+              "start": 8.8,
+              "end": 8.92,
+              "from": 129,
+              "to": 132
+            },
+            {
+              "start": 9.04,
+              "end": 9.32,
+              "from": 133,
+              "to": 139
+            },
+            {
+              "start": 9.382,
+              "end": 10.382,
+              "from": 141,
+              "to": 145
+            },
+            {
+              "start": 10.382,
+              "end": 10.542,
+              "from": 146,
+              "to": 151
+            },
+            {
+              "start": 10.622,
+              "end": 10.702,
+              "from": 152,
+              "to": 154
+            },
+            {
+              "start": 10.862,
+              "end": 11.222,
+              "from": 155,
+              "to": 158
+            },
+            {
+              "start": 11.422,
+              "end": 11.542,
+              "from": 160,
+              "to": 162
+            },
+            {
+              "start": 11.582,
+              "end": 11.862,
+              "from": 163,
+              "to": 170
+            },
+            {
+              "start": 11.902,
+              "end": 12.062,
+              "from": 171,
+              "to": 173
+            },
+            {
+              "start": 12.102,
+              "end": 12.542,
+              "from": 174,
+              "to": 182
+            },
+            {
+              "start": 12.662,
+              "end": 12.942,
+              "from": 183,
+              "to": 191
+            }
+          ]
+        },
+        "ending": {
+          "title": "À toi de réfléchir",
+          "text": "Si tu étais à la place du paysan, que ferais-tu demain ?",
+          "narration": "immersive/media/fr-page-ending.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.44,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.44,
+              "end": 0.48,
+              "from": 3,
+              "to": 5
+            },
+            {
+              "start": 0.48,
+              "end": 0.52,
+              "from": 6,
+              "to": 11
+            },
+            {
+              "start": 0.52,
+              "end": 0.6,
+              "from": 12,
+              "to": 13
+            },
+            {
+              "start": 0.6,
+              "end": 0.68,
+              "from": 14,
+              "to": 16
+            },
+            {
+              "start": 0.68,
+              "end": 0.8,
+              "from": 17,
+              "to": 22
+            },
+            {
+              "start": 1,
+              "end": 1.08,
+              "from": 23,
+              "to": 25
+            },
+            {
+              "start": 1.16,
+              "end": 1.72,
+              "from": 26,
+              "to": 32
+            },
+            {
+              "start": 2.04,
+              "end": 2.2,
+              "from": 34,
+              "to": 37
+            },
+            {
+              "start": 2.28,
+              "end": 2.8,
+              "from": 38,
+              "to": 47
+            },
+            {
+              "start": 2.84,
+              "end": 3,
+              "from": 48,
+              "to": 54
+            }
+          ]
+        }
+      }
+    },
+    "es": {
+      "label": "Español",
+      "title": "La espera junto al tocón",
+      "blurb": "Un conejo, un tocón y un campesino que espera volver a tener suerte.",
+      "pages": {
+        "cover": {
+          "title": "La espera junto al tocón",
+          "text": "Un conejo, un tocón\ny un campesino que espera volver a tener suerte.",
+          "narration": "immersive/media/es-page-cover.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.32,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.32,
+              "end": 0.56,
+              "from": 3,
+              "to": 9
+            },
+            {
+              "start": 0.88,
+              "end": 1.04,
+              "from": 11,
+              "to": 13
+            },
+            {
+              "start": 1.2,
+              "end": 1.64,
+              "from": 14,
+              "to": 19
+            },
+            {
+              "start": 2,
+              "end": 2.2,
+              "from": 20,
+              "to": 21
+            },
+            {
+              "start": 2.2,
+              "end": 2.36,
+              "from": 22,
+              "to": 24
+            },
+            {
+              "start": 2.44,
+              "end": 3.2,
+              "from": 25,
+              "to": 34
+            },
+            {
+              "start": 3.28,
+              "end": 3.44,
+              "from": 35,
+              "to": 38
+            },
+            {
+              "start": 3.44,
+              "end": 3.76,
+              "from": 39,
+              "to": 45
+            },
+            {
+              "start": 3.92,
+              "end": 4.16,
+              "from": 46,
+              "to": 52
+            },
+            {
+              "start": 4.16,
+              "end": 4.32,
+              "from": 53,
+              "to": 54
+            },
+            {
+              "start": 4.32,
+              "end": 4.48,
+              "from": 55,
+              "to": 60
+            },
+            {
+              "start": 4.64,
+              "end": 5,
+              "from": 61,
+              "to": 67
+            }
+          ]
+        },
+        "field": {
+          "title": "El campesino trabaja",
+          "text": "Hace mucho tiempo, en el reino de Song, vivía un campesino.\nCada mañana llevaba su azada al campo para remover la tierra. Con la brisa, los brotes de arroz se mecían suavemente.",
+          "narration": "immersive/media/es-page-field.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.12,
+              "from": 0,
+              "to": 4
+            },
+            {
+              "start": 0.32,
+              "end": 0.56,
+              "from": 5,
+              "to": 10
+            },
+            {
+              "start": 0.56,
+              "end": 0.76,
+              "from": 11,
+              "to": 17
+            },
+            {
+              "start": 1.44,
+              "end": 1.6,
+              "from": 19,
+              "to": 21
+            },
+            {
+              "start": 1.6,
+              "end": 1.72,
+              "from": 22,
+              "to": 24
+            },
+            {
+              "start": 1.72,
+              "end": 2.04,
+              "from": 25,
+              "to": 30
+            },
+            {
+              "start": 2.08,
+              "end": 2.24,
+              "from": 31,
+              "to": 33
+            },
+            {
+              "start": 2.4,
+              "end": 2.88,
+              "from": 34,
+              "to": 38
+            },
+            {
+              "start": 3.12,
+              "end": 3.6,
+              "from": 40,
+              "to": 45
+            },
+            {
+              "start": 3.6,
+              "end": 3.72,
+              "from": 46,
+              "to": 48
+            },
+            {
+              "start": 3.8,
+              "end": 4.28,
+              "from": 49,
+              "to": 58
+            },
+            {
+              "start": 5.16,
+              "end": 5.52,
+              "from": 60,
+              "to": 64
+            },
+            {
+              "start": 5.56,
+              "end": 5.8,
+              "from": 65,
+              "to": 71
+            },
+            {
+              "start": 6,
+              "end": 6.4,
+              "from": 72,
+              "to": 79
+            },
+            {
+              "start": 6.48,
+              "end": 6.6,
+              "from": 80,
+              "to": 82
+            },
+            {
+              "start": 6.72,
+              "end": 7.16,
+              "from": 83,
+              "to": 88
+            },
+            {
+              "start": 7.28,
+              "end": 7.4,
+              "from": 89,
+              "to": 91
+            },
+            {
+              "start": 7.44,
+              "end": 7.76,
+              "from": 92,
+              "to": 97
+            },
+            {
+              "start": 7.84,
+              "end": 8.04,
+              "from": 98,
+              "to": 102
+            },
+            {
+              "start": 8.04,
+              "end": 8.44,
+              "from": 103,
+              "to": 110
+            },
+            {
+              "start": 8.52,
+              "end": 8.6,
+              "from": 111,
+              "to": 113
+            },
+            {
+              "start": 8.6,
+              "end": 8.84,
+              "from": 114,
+              "to": 120
+            },
+            {
+              "start": 9.022,
+              "end": 9.822,
+              "from": 122,
+              "to": 125
+            },
+            {
+              "start": 9.822,
+              "end": 9.942,
+              "from": 126,
+              "to": 128
+            },
+            {
+              "start": 10.062,
+              "end": 10.502,
+              "from": 129,
+              "to": 134
+            },
+            {
+              "start": 10.742,
+              "end": 10.902,
+              "from": 136,
+              "to": 139
+            },
+            {
+              "start": 11.022,
+              "end": 11.502,
+              "from": 140,
+              "to": 146
+            },
+            {
+              "start": 11.542,
+              "end": 11.622,
+              "from": 147,
+              "to": 149
+            },
+            {
+              "start": 11.622,
+              "end": 11.902,
+              "from": 150,
+              "to": 155
+            },
+            {
+              "start": 11.942,
+              "end": 12.102,
+              "from": 156,
+              "to": 158
+            },
+            {
+              "start": 12.182,
+              "end": 12.702,
+              "from": 159,
+              "to": 165
+            },
+            {
+              "start": 12.822,
+              "end": 13.342,
+              "from": 166,
+              "to": 176
+            }
+          ]
+        },
+        "rabbit": {
+          "title": "¡Pum!",
+          "text": "Un día, un conejo silvestre salió disparado de entre la hierba.\n¡Pum! Chocó con un tocón junto al campo y se quedó quieto en la hierba.",
+          "narration": "immersive/media/es-page-rabbit.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.24,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.24,
+              "end": 0.4,
+              "from": 3,
+              "to": 6
+            },
+            {
+              "start": 0.88,
+              "end": 1.04,
+              "from": 8,
+              "to": 10
+            },
+            {
+              "start": 1.04,
+              "end": 1.4,
+              "from": 11,
+              "to": 17
+            },
+            {
+              "start": 1.52,
+              "end": 2.16,
+              "from": 18,
+              "to": 27
+            },
+            {
+              "start": 2.36,
+              "end": 2.68,
+              "from": 28,
+              "to": 33
+            },
+            {
+              "start": 2.8,
+              "end": 3.36,
+              "from": 34,
+              "to": 43
+            },
+            {
+              "start": 3.48,
+              "end": 3.6,
+              "from": 44,
+              "to": 46
+            },
+            {
+              "start": 3.68,
+              "end": 3.84,
+              "from": 47,
+              "to": 52
+            },
+            {
+              "start": 3.88,
+              "end": 3.96,
+              "from": 53,
+              "to": 55
+            },
+            {
+              "start": 4,
+              "end": 4.36,
+              "from": 56,
+              "to": 62
+            },
+            {
+              "start": 5.08,
+              "end": 5.44,
+              "from": 65,
+              "to": 68
+            },
+            {
+              "start": 6.04,
+              "end": 6.52,
+              "from": 70,
+              "to": 75
+            },
+            {
+              "start": 6.52,
+              "end": 6.6,
+              "from": 76,
+              "to": 79
+            },
+            {
+              "start": 6.6,
+              "end": 6.72,
+              "from": 80,
+              "to": 82
+            },
+            {
+              "start": 6.76,
+              "end": 7.2,
+              "from": 83,
+              "to": 88
+            },
+            {
+              "start": 7.32,
+              "end": 7.52,
+              "from": 89,
+              "to": 94
+            },
+            {
+              "start": 7.6,
+              "end": 7.72,
+              "from": 95,
+              "to": 97
+            },
+            {
+              "start": 7.8,
+              "end": 8.16,
+              "from": 98,
+              "to": 103
+            },
+            {
+              "start": 8.28,
+              "end": 8.44,
+              "from": 104,
+              "to": 105
+            },
+            {
+              "start": 8.44,
+              "end": 8.6,
+              "from": 106,
+              "to": 108
+            },
+            {
+              "start": 8.6,
+              "end": 8.76,
+              "from": 109,
+              "to": 114
+            },
+            {
+              "start": 8.88,
+              "end": 9.2,
+              "from": 115,
+              "to": 121
+            },
+            {
+              "start": 9.28,
+              "end": 9.36,
+              "from": 122,
+              "to": 124
+            },
+            {
+              "start": 9.36,
+              "end": 9.48,
+              "from": 125,
+              "to": 127
+            },
+            {
+              "start": 9.48,
+              "end": 9.92,
+              "from": 128,
+              "to": 134
+            }
+          ]
+        },
+        "luck": {
+          "title": "Un golpe de suerte",
+          "text": "El campesino dejó su azada, corrió y recogió al conejo.\n«Si cada día un conejo choca con el tocón, ¡podré dejar de trabajar en el campo!», pensó.",
+          "narration": "immersive/media/es-page-luck.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.04,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.12,
+              "end": 0.76,
+              "from": 3,
+              "to": 12
+            },
+            {
+              "start": 0.88,
+              "end": 1.08,
+              "from": 13,
+              "to": 17
+            },
+            {
+              "start": 1.16,
+              "end": 1.28,
+              "from": 18,
+              "to": 20
+            },
+            {
+              "start": 1.36,
+              "end": 1.84,
+              "from": 21,
+              "to": 26
+            },
+            {
+              "start": 2.24,
+              "end": 2.64,
+              "from": 28,
+              "to": 34
+            },
+            {
+              "start": 2.72,
+              "end": 2.88,
+              "from": 35,
+              "to": 36
+            },
+            {
+              "start": 2.96,
+              "end": 3.48,
+              "from": 37,
+              "to": 44
+            },
+            {
+              "start": 3.56,
+              "end": 3.68,
+              "from": 45,
+              "to": 47
+            },
+            {
+              "start": 3.72,
+              "end": 4.04,
+              "from": 48,
+              "to": 54
+            },
+            {
+              "start": 4.48,
+              "end": 5.24,
+              "from": 57,
+              "to": 59
+            },
+            {
+              "start": 5.24,
+              "end": 5.48,
+              "from": 60,
+              "to": 64
+            },
+            {
+              "start": 5.48,
+              "end": 5.68,
+              "from": 65,
+              "to": 68
+            },
+            {
+              "start": 5.8,
+              "end": 5.92,
+              "from": 69,
+              "to": 71
+            },
+            {
+              "start": 5.92,
+              "end": 6.28,
+              "from": 72,
+              "to": 78
+            },
+            {
+              "start": 6.44,
+              "end": 6.76,
+              "from": 79,
+              "to": 84
+            },
+            {
+              "start": 6.84,
+              "end": 6.96,
+              "from": 85,
+              "to": 88
+            },
+            {
+              "start": 6.96,
+              "end": 7.04,
+              "from": 89,
+              "to": 91
+            },
+            {
+              "start": 7.12,
+              "end": 7.64,
+              "from": 92,
+              "to": 97
+            },
+            {
+              "start": 7.96,
+              "end": 8.24,
+              "from": 100,
+              "to": 105
+            },
+            {
+              "start": 8.36,
+              "end": 8.56,
+              "from": 106,
+              "to": 111
+            },
+            {
+              "start": 8.64,
+              "end": 8.76,
+              "from": 112,
+              "to": 114
+            },
+            {
+              "start": 8.76,
+              "end": 9.04,
+              "from": 115,
+              "to": 123
+            },
+            {
+              "start": 9.16,
+              "end": 9.28,
+              "from": 124,
+              "to": 126
+            },
+            {
+              "start": 9.28,
+              "end": 9.36,
+              "from": 127,
+              "to": 129
+            },
+            {
+              "start": 9.4,
+              "end": 9.72,
+              "from": 130,
+              "to": 135
+            },
+            {
+              "start": 10.302,
+              "end": 10.662,
+              "from": 139,
+              "to": 144
+            }
+          ]
+        },
+        "waiting": {
+          "title": "Espera y más espera",
+          "text": "Al día siguiente, el campesino dejó la azada a un lado y se sentó junto al tocón.\nEl sol salió y se puso. En el sendero no vio ni un par de orejas de conejo.",
+          "narration": "immersive/media/es-page-waiting.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.32,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.32,
+              "end": 0.36,
+              "from": 3,
+              "to": 6
+            },
+            {
+              "start": 0.44,
+              "end": 0.72,
+              "from": 7,
+              "to": 16
+            },
+            {
+              "start": 1.2,
+              "end": 1.36,
+              "from": 18,
+              "to": 20
+            },
+            {
+              "start": 1.44,
+              "end": 2.08,
+              "from": 21,
+              "to": 30
+            },
+            {
+              "start": 2.16,
+              "end": 2.4,
+              "from": 31,
+              "to": 35
+            },
+            {
+              "start": 2.44,
+              "end": 2.56,
+              "from": 36,
+              "to": 38
+            },
+            {
+              "start": 2.64,
+              "end": 3.08,
+              "from": 39,
+              "to": 44
+            },
+            {
+              "start": 3.2,
+              "end": 3.32,
+              "from": 45,
+              "to": 46
+            },
+            {
+              "start": 3.32,
+              "end": 3.4,
+              "from": 47,
+              "to": 49
+            },
+            {
+              "start": 3.44,
+              "end": 3.6,
+              "from": 50,
+              "to": 54
+            },
+            {
+              "start": 3.8,
+              "end": 3.96,
+              "from": 55,
+              "to": 56
+            },
+            {
+              "start": 3.96,
+              "end": 4.12,
+              "from": 57,
+              "to": 59
+            },
+            {
+              "start": 4.2,
+              "end": 4.52,
+              "from": 60,
+              "to": 65
+            },
+            {
+              "start": 4.6,
+              "end": 4.8,
+              "from": 66,
+              "to": 71
+            },
+            {
+              "start": 4.88,
+              "end": 5,
+              "from": 72,
+              "to": 74
+            },
+            {
+              "start": 5.08,
+              "end": 5.44,
+              "from": 75,
+              "to": 80
+            },
+            {
+              "start": 5.76,
+              "end": 6.72,
+              "from": 82,
+              "to": 84
+            },
+            {
+              "start": 6.72,
+              "end": 6.76,
+              "from": 85,
+              "to": 88
+            },
+            {
+              "start": 6.92,
+              "end": 7.24,
+              "from": 89,
+              "to": 94
+            },
+            {
+              "start": 7.32,
+              "end": 7.48,
+              "from": 95,
+              "to": 96
+            },
+            {
+              "start": 7.48,
+              "end": 7.68,
+              "from": 97,
+              "to": 99
+            },
+            {
+              "start": 7.68,
+              "end": 8,
+              "from": 100,
+              "to": 104
+            },
+            {
+              "start": 8.062,
+              "end": 8.862,
+              "from": 106,
+              "to": 108
+            },
+            {
+              "start": 8.862,
+              "end": 8.942,
+              "from": 109,
+              "to": 111
+            },
+            {
+              "start": 9.062,
+              "end": 9.622,
+              "from": 112,
+              "to": 119
+            },
+            {
+              "start": 9.702,
+              "end": 9.862,
+              "from": 120,
+              "to": 122
+            },
+            {
+              "start": 9.862,
+              "end": 10.142,
+              "from": 123,
+              "to": 126
+            },
+            {
+              "start": 10.222,
+              "end": 10.342,
+              "from": 127,
+              "to": 129
+            },
+            {
+              "start": 10.342,
+              "end": 10.502,
+              "from": 130,
+              "to": 132
+            },
+            {
+              "start": 10.542,
+              "end": 10.662,
+              "from": 133,
+              "to": 136
+            },
+            {
+              "start": 10.782,
+              "end": 10.902,
+              "from": 137,
+              "to": 139
+            },
+            {
+              "start": 10.942,
+              "end": 11.342,
+              "from": 140,
+              "to": 146
+            },
+            {
+              "start": 11.382,
+              "end": 11.502,
+              "from": 147,
+              "to": 149
+            },
+            {
+              "start": 11.502,
+              "end": 11.862,
+              "from": 150,
+              "to": 156
+            }
+          ]
+        },
+        "weeds": {
+          "title": "Crece la maleza",
+          "text": "Pasó un día, y luego otro. No apareció ningún conejo junto al tocón.\nDetrás del campesino, la maleza creció más que los brotes de arroz.",
+          "narration": "immersive/media/es-page-weeds.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.44,
+              "from": 0,
+              "to": 4
+            },
+            {
+              "start": 0.44,
+              "end": 0.56,
+              "from": 5,
+              "to": 7
+            },
+            {
+              "start": 0.56,
+              "end": 0.76,
+              "from": 8,
+              "to": 11
+            },
+            {
+              "start": 1.2,
+              "end": 1.4,
+              "from": 13,
+              "to": 14
+            },
+            {
+              "start": 1.4,
+              "end": 1.6,
+              "from": 15,
+              "to": 20
+            },
+            {
+              "start": 1.72,
+              "end": 1.92,
+              "from": 21,
+              "to": 25
+            },
+            {
+              "start": 2.6,
+              "end": 3.24,
+              "from": 27,
+              "to": 29
+            },
+            {
+              "start": 3.24,
+              "end": 3.48,
+              "from": 30,
+              "to": 38
+            },
+            {
+              "start": 3.6,
+              "end": 3.84,
+              "from": 39,
+              "to": 45
+            },
+            {
+              "start": 4.04,
+              "end": 4.44,
+              "from": 46,
+              "to": 52
+            },
+            {
+              "start": 4.52,
+              "end": 4.76,
+              "from": 53,
+              "to": 58
+            },
+            {
+              "start": 4.8,
+              "end": 4.92,
+              "from": 59,
+              "to": 61
+            },
+            {
+              "start": 5.04,
+              "end": 5.44,
+              "from": 62,
+              "to": 67
+            },
+            {
+              "start": 6.04,
+              "end": 6.44,
+              "from": 69,
+              "to": 75
+            },
+            {
+              "start": 6.52,
+              "end": 6.64,
+              "from": 76,
+              "to": 79
+            },
+            {
+              "start": 6.72,
+              "end": 7.44,
+              "from": 80,
+              "to": 89
+            },
+            {
+              "start": 7.6,
+              "end": 7.72,
+              "from": 91,
+              "to": 93
+            },
+            {
+              "start": 7.88,
+              "end": 8.36,
+              "from": 94,
+              "to": 100
+            },
+            {
+              "start": 8.56,
+              "end": 8.88,
+              "from": 101,
+              "to": 107
+            },
+            {
+              "start": 8.92,
+              "end": 9.08,
+              "from": 108,
+              "to": 111
+            },
+            {
+              "start": 9.08,
+              "end": 9.28,
+              "from": 112,
+              "to": 115
+            },
+            {
+              "start": 9.28,
+              "end": 9.4,
+              "from": 116,
+              "to": 119
+            },
+            {
+              "start": 9.52,
+              "end": 10,
+              "from": 120,
+              "to": 126
+            },
+            {
+              "start": 10.08,
+              "end": 10.16,
+              "from": 127,
+              "to": 129
+            },
+            {
+              "start": 10.16,
+              "end": 10.4,
+              "from": 130,
+              "to": 135
+            }
+          ]
+        },
+        "harvest": {
+          "title": "Llega el otoño",
+          "text": "Los vecinos ataban manojos de arroz dorado. El campesino no tenía nada que cosechar.\nPor fin entendió que había encontrado al conejo por casualidad. Si quería arroz, tenía que cultivarlo él mismo.",
+          "narration": "immersive/media/es-page-harvest.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.08,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.08,
+              "end": 0.4,
+              "from": 4,
+              "to": 11
+            },
+            {
+              "start": 0.6,
+              "end": 1.04,
+              "from": 12,
+              "to": 18
+            },
+            {
+              "start": 1.28,
+              "end": 1.8,
+              "from": 19,
+              "to": 26
+            },
+            {
+              "start": 1.84,
+              "end": 1.96,
+              "from": 27,
+              "to": 29
+            },
+            {
+              "start": 1.96,
+              "end": 2.2,
+              "from": 30,
+              "to": 35
+            },
+            {
+              "start": 2.28,
+              "end": 2.56,
+              "from": 36,
+              "to": 42
+            },
+            {
+              "start": 2.6,
+              "end": 3.32,
+              "from": 44,
+              "to": 46
+            },
+            {
+              "start": 3.44,
+              "end": 4.12,
+              "from": 47,
+              "to": 56
+            },
+            {
+              "start": 4.24,
+              "end": 4.4,
+              "from": 57,
+              "to": 59
+            },
+            {
+              "start": 4.4,
+              "end": 4.6,
+              "from": 60,
+              "to": 65
+            },
+            {
+              "start": 4.72,
+              "end": 4.92,
+              "from": 66,
+              "to": 70
+            },
+            {
+              "start": 4.92,
+              "end": 5.12,
+              "from": 71,
+              "to": 74
+            },
+            {
+              "start": 5.24,
+              "end": 5.76,
+              "from": 75,
+              "to": 83
+            },
+            {
+              "start": 5.812,
+              "end": 6.892,
+              "from": 85,
+              "to": 88
+            },
+            {
+              "start": 6.892,
+              "end": 7.012,
+              "from": 89,
+              "to": 92
+            },
+            {
+              "start": 7.172,
+              "end": 7.692,
+              "from": 93,
+              "to": 101
+            },
+            {
+              "start": 7.732,
+              "end": 7.892,
+              "from": 102,
+              "to": 105
+            },
+            {
+              "start": 7.892,
+              "end": 8.132,
+              "from": 106,
+              "to": 111
+            },
+            {
+              "start": 8.212,
+              "end": 8.572,
+              "from": 112,
+              "to": 122
+            },
+            {
+              "start": 8.692,
+              "end": 8.852,
+              "from": 123,
+              "to": 125
+            },
+            {
+              "start": 8.892,
+              "end": 9.292,
+              "from": 126,
+              "to": 132
+            },
+            {
+              "start": 9.372,
+              "end": 9.532,
+              "from": 133,
+              "to": 136
+            },
+            {
+              "start": 9.572,
+              "end": 10.052,
+              "from": 137,
+              "to": 147
+            },
+            {
+              "start": 10.642,
+              "end": 11.162,
+              "from": 149,
+              "to": 151
+            },
+            {
+              "start": 11.162,
+              "end": 11.202,
+              "from": 152,
+              "to": 158
+            },
+            {
+              "start": 11.322,
+              "end": 11.802,
+              "from": 159,
+              "to": 164
+            },
+            {
+              "start": 12.082,
+              "end": 12.322,
+              "from": 166,
+              "to": 171
+            },
+            {
+              "start": 12.322,
+              "end": 12.482,
+              "from": 172,
+              "to": 175
+            },
+            {
+              "start": 12.562,
+              "end": 13.282,
+              "from": 176,
+              "to": 186
+            },
+            {
+              "start": 13.402,
+              "end": 13.562,
+              "from": 187,
+              "to": 189
+            },
+            {
+              "start": 13.722,
+              "end": 13.802,
+              "from": 190,
+              "to": 195
+            }
+          ]
+        },
+        "ending": {
+          "title": "Piensa un momento",
+          "text": "Si tú fueras el campesino, ¿qué harías mañana?",
+          "narration": "immersive/media/es-page-ending.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.04,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.04,
+              "end": 0.36,
+              "from": 3,
+              "to": 5
+            },
+            {
+              "start": 0.44,
+              "end": 0.72,
+              "from": 6,
+              "to": 12
+            },
+            {
+              "start": 0.8,
+              "end": 0.88,
+              "from": 13,
+              "to": 15
+            },
+            {
+              "start": 0.92,
+              "end": 1.56,
+              "from": 16,
+              "to": 25
+            },
+            {
+              "start": 2.04,
+              "end": 2.24,
+              "from": 28,
+              "to": 31
+            },
+            {
+              "start": 2.28,
+              "end": 2.56,
+              "from": 32,
+              "to": 38
+            },
+            {
+              "start": 2.64,
+              "end": 2.84,
+              "from": 39,
+              "to": 45
+            }
+          ]
+        }
+      }
+    },
+    "ja": {
+      "label": "日本語",
+      "title": "切り株でウサギを待つ",
+      "blurb": "ウサギと切り株。そして、もう一度いいことが起きるのを待つ農夫のお話。",
+      "pages": {
+        "cover": {
+          "title": "切り株でウサギを待つ",
+          "text": "ウサギと切り株。\nそして、もう一度いいことが起きるのを待つ農夫のお話。",
+          "narration": "immersive/media/ja-page-cover.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.36,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.44,
+              "end": 0.6,
+              "from": 3,
+              "to": 4
+            },
+            {
+              "start": 0.68,
+              "end": 0.88,
+              "from": 4,
+              "to": 7
+            },
+            {
+              "start": 2.36,
+              "end": 2.8,
+              "from": 9,
+              "to": 12
+            },
+            {
+              "start": 3.2,
+              "end": 3.88,
+              "from": 13,
+              "to": 17
+            },
+            {
+              "start": 3.92,
+              "end": 4.24,
+              "from": 17,
+              "to": 19
+            },
+            {
+              "start": 4.24,
+              "end": 4.48,
+              "from": 19,
+              "to": 21
+            },
+            {
+              "start": 4.48,
+              "end": 4.6,
+              "from": 21,
+              "to": 22
+            },
+            {
+              "start": 4.64,
+              "end": 5.04,
+              "from": 22,
+              "to": 25
+            },
+            {
+              "start": 5.04,
+              "end": 5.24,
+              "from": 25,
+              "to": 26
+            },
+            {
+              "start": 5.24,
+              "end": 5.32,
+              "from": 26,
+              "to": 27
+            },
+            {
+              "start": 5.4,
+              "end": 5.72,
+              "from": 27,
+              "to": 29
+            },
+            {
+              "start": 5.96,
+              "end": 6.32,
+              "from": 29,
+              "to": 31
+            },
+            {
+              "start": 6.48,
+              "end": 6.56,
+              "from": 31,
+              "to": 32
+            },
+            {
+              "start": 6.56,
+              "end": 6.88,
+              "from": 32,
+              "to": 34
+            }
+          ]
+        },
+        "field": {
+          "title": "畑で働く農夫",
+          "text": "むかし、宋の国にひとりの農夫がいました。\n毎朝、くわをかついで畑へ行き、土をたがやしました。風がふくと、緑の稲の苗がそっとゆれました。",
+          "narration": "immersive/media/ja-page-field.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.4,
+              "from": 0,
+              "to": 3
+            },
+            {
+              "start": 0.92,
+              "end": 1,
+              "from": 4,
+              "to": 5
+            },
+            {
+              "start": 1.28,
+              "end": 1.48,
+              "from": 5,
+              "to": 6
+            },
+            {
+              "start": 1.48,
+              "end": 1.76,
+              "from": 6,
+              "to": 7
+            },
+            {
+              "start": 1.76,
+              "end": 1.96,
+              "from": 7,
+              "to": 8
+            },
+            {
+              "start": 1.96,
+              "end": 2.36,
+              "from": 8,
+              "to": 11
+            },
+            {
+              "start": 2.36,
+              "end": 2.44,
+              "from": 11,
+              "to": 12
+            },
+            {
+              "start": 2.6,
+              "end": 2.96,
+              "from": 12,
+              "to": 14
+            },
+            {
+              "start": 3.04,
+              "end": 3.16,
+              "from": 14,
+              "to": 15
+            },
+            {
+              "start": 3.16,
+              "end": 3.36,
+              "from": 15,
+              "to": 17
+            },
+            {
+              "start": 3.36,
+              "end": 3.48,
+              "from": 17,
+              "to": 19
+            },
+            {
+              "start": 4.4,
+              "end": 5,
+              "from": 21,
+              "to": 23
+            },
+            {
+              "start": 5.28,
+              "end": 5.32,
+              "from": 24,
+              "to": 25
+            },
+            {
+              "start": 5.52,
+              "end": 5.6,
+              "from": 25,
+              "to": 26
+            },
+            {
+              "start": 5.64,
+              "end": 5.76,
+              "from": 26,
+              "to": 27
+            },
+            {
+              "start": 5.8,
+              "end": 5.84,
+              "from": 27,
+              "to": 28
+            },
+            {
+              "start": 6.04,
+              "end": 6.36,
+              "from": 28,
+              "to": 31
+            },
+            {
+              "start": 6.44,
+              "end": 6.52,
+              "from": 31,
+              "to": 32
+            },
+            {
+              "start": 6.88,
+              "end": 7,
+              "from": 32,
+              "to": 33
+            },
+            {
+              "start": 7,
+              "end": 7.32,
+              "from": 33,
+              "to": 35
+            },
+            {
+              "start": 7.48,
+              "end": 7.56,
+              "from": 36,
+              "to": 37
+            },
+            {
+              "start": 7.84,
+              "end": 7.96,
+              "from": 37,
+              "to": 38
+            },
+            {
+              "start": 8.04,
+              "end": 8.08,
+              "from": 38,
+              "to": 39
+            },
+            {
+              "start": 8.24,
+              "end": 8.36,
+              "from": 39,
+              "to": 40
+            },
+            {
+              "start": 8.36,
+              "end": 8.56,
+              "from": 40,
+              "to": 41
+            },
+            {
+              "start": 8.56,
+              "end": 8.72,
+              "from": 41,
+              "to": 43
+            },
+            {
+              "start": 8.72,
+              "end": 8.84,
+              "from": 43,
+              "to": 45
+            },
+            {
+              "start": 9.812,
+              "end": 9.892,
+              "from": 46,
+              "to": 47
+            },
+            {
+              "start": 10.092,
+              "end": 10.252,
+              "from": 47,
+              "to": 48
+            },
+            {
+              "start": 10.332,
+              "end": 10.732,
+              "from": 48,
+              "to": 50
+            },
+            {
+              "start": 10.732,
+              "end": 10.892,
+              "from": 50,
+              "to": 51
+            },
+            {
+              "start": 11.012,
+              "end": 11.132,
+              "from": 52,
+              "to": 53
+            },
+            {
+              "start": 11.372,
+              "end": 11.532,
+              "from": 53,
+              "to": 54
+            },
+            {
+              "start": 11.652,
+              "end": 11.692,
+              "from": 54,
+              "to": 55
+            },
+            {
+              "start": 11.932,
+              "end": 12.092,
+              "from": 55,
+              "to": 56
+            },
+            {
+              "start": 12.412,
+              "end": 12.452,
+              "from": 56,
+              "to": 57
+            },
+            {
+              "start": 12.532,
+              "end": 12.692,
+              "from": 57,
+              "to": 58
+            },
+            {
+              "start": 12.692,
+              "end": 13.172,
+              "from": 58,
+              "to": 61
+            },
+            {
+              "start": 13.292,
+              "end": 13.332,
+              "from": 61,
+              "to": 62
+            },
+            {
+              "start": 13.452,
+              "end": 13.572,
+              "from": 62,
+              "to": 63
+            },
+            {
+              "start": 13.572,
+              "end": 13.612,
+              "from": 63,
+              "to": 64
+            },
+            {
+              "start": 13.612,
+              "end": 13.732,
+              "from": 64,
+              "to": 66
+            }
+          ]
+        },
+        "rabbit": {
+          "title": "ドン！",
+          "text": "ある日、野ウサギが草むらからとび出しました。\nドン！ 畑のそばの切り株にぶつかって、草の中で動かなくなりました。",
+          "narration": "immersive/media/ja-page-rabbit.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.28,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.28,
+              "end": 0.6,
+              "from": 2,
+              "to": 3
+            },
+            {
+              "start": 0.92,
+              "end": 1.56,
+              "from": 4,
+              "to": 8
+            },
+            {
+              "start": 1.64,
+              "end": 1.76,
+              "from": 8,
+              "to": 9
+            },
+            {
+              "start": 1.88,
+              "end": 2.48,
+              "from": 9,
+              "to": 12
+            },
+            {
+              "start": 2.48,
+              "end": 2.64,
+              "from": 12,
+              "to": 14
+            },
+            {
+              "start": 2.64,
+              "end": 2.76,
+              "from": 14,
+              "to": 15
+            },
+            {
+              "start": 2.76,
+              "end": 2.92,
+              "from": 15,
+              "to": 16
+            },
+            {
+              "start": 3,
+              "end": 3.12,
+              "from": 16,
+              "to": 17
+            },
+            {
+              "start": 3.12,
+              "end": 3.28,
+              "from": 17,
+              "to": 19
+            },
+            {
+              "start": 3.28,
+              "end": 3.4,
+              "from": 19,
+              "to": 21
+            },
+            {
+              "start": 3.52,
+              "end": 4.2,
+              "from": 23,
+              "to": 25
+            },
+            {
+              "start": 5.172,
+              "end": 5.252,
+              "from": 27,
+              "to": 28
+            },
+            {
+              "start": 5.612,
+              "end": 5.772,
+              "from": 28,
+              "to": 29
+            },
+            {
+              "start": 5.772,
+              "end": 6.012,
+              "from": 29,
+              "to": 31
+            },
+            {
+              "start": 6.012,
+              "end": 6.132,
+              "from": 31,
+              "to": 32
+            },
+            {
+              "start": 6.212,
+              "end": 6.572,
+              "from": 32,
+              "to": 35
+            },
+            {
+              "start": 6.852,
+              "end": 7.012,
+              "from": 35,
+              "to": 36
+            },
+            {
+              "start": 7.012,
+              "end": 7.292,
+              "from": 36,
+              "to": 38
+            },
+            {
+              "start": 7.292,
+              "end": 7.572,
+              "from": 38,
+              "to": 41
+            },
+            {
+              "start": 7.932,
+              "end": 8.012,
+              "from": 42,
+              "to": 43
+            },
+            {
+              "start": 8.292,
+              "end": 8.412,
+              "from": 43,
+              "to": 44
+            },
+            {
+              "start": 8.412,
+              "end": 8.572,
+              "from": 44,
+              "to": 45
+            },
+            {
+              "start": 8.572,
+              "end": 8.772,
+              "from": 45,
+              "to": 46
+            },
+            {
+              "start": 8.812,
+              "end": 9.012,
+              "from": 46,
+              "to": 47
+            },
+            {
+              "start": 9.052,
+              "end": 9.252,
+              "from": 47,
+              "to": 48
+            },
+            {
+              "start": 9.252,
+              "end": 9.452,
+              "from": 48,
+              "to": 50
+            },
+            {
+              "start": 9.452,
+              "end": 9.572,
+              "from": 50,
+              "to": 52
+            },
+            {
+              "start": 9.572,
+              "end": 9.612,
+              "from": 52,
+              "to": 53
+            },
+            {
+              "start": 9.612,
+              "end": 9.732,
+              "from": 53,
+              "to": 55
+            }
+          ]
+        },
+        "luck": {
+          "title": "たまたまの幸運",
+          "text": "農夫はくわを置いてかけより、ウサギをだき上げました。\n「毎日ウサギが切り株にぶつかったら、もう畑で働かなくていいぞ」と思いました。",
+          "narration": "immersive/media/ja-page-luck.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.32,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.44,
+              "end": 0.6,
+              "from": 2,
+              "to": 3
+            },
+            {
+              "start": 0.68,
+              "end": 0.72,
+              "from": 3,
+              "to": 4
+            },
+            {
+              "start": 0.96,
+              "end": 1.04,
+              "from": 4,
+              "to": 5
+            },
+            {
+              "start": 1.08,
+              "end": 1.24,
+              "from": 5,
+              "to": 6
+            },
+            {
+              "start": 1.24,
+              "end": 1.4,
+              "from": 6,
+              "to": 7
+            },
+            {
+              "start": 1.4,
+              "end": 1.48,
+              "from": 7,
+              "to": 8
+            },
+            {
+              "start": 1.48,
+              "end": 1.56,
+              "from": 8,
+              "to": 9
+            },
+            {
+              "start": 1.56,
+              "end": 1.88,
+              "from": 9,
+              "to": 11
+            },
+            {
+              "start": 2,
+              "end": 2.24,
+              "from": 11,
+              "to": 13
+            },
+            {
+              "start": 2.6,
+              "end": 2.96,
+              "from": 14,
+              "to": 17
+            },
+            {
+              "start": 3,
+              "end": 3.12,
+              "from": 17,
+              "to": 18
+            },
+            {
+              "start": 3.2,
+              "end": 3.28,
+              "from": 18,
+              "to": 19
+            },
+            {
+              "start": 3.4,
+              "end": 3.48,
+              "from": 19,
+              "to": 20
+            },
+            {
+              "start": 3.56,
+              "end": 3.76,
+              "from": 20,
+              "to": 22
+            },
+            {
+              "start": 3.76,
+              "end": 3.8,
+              "from": 22,
+              "to": 23
+            },
+            {
+              "start": 3.8,
+              "end": 3.92,
+              "from": 23,
+              "to": 25
+            },
+            {
+              "start": 5.08,
+              "end": 5.52,
+              "from": 28,
+              "to": 30
+            },
+            {
+              "start": 5.68,
+              "end": 6,
+              "from": 30,
+              "to": 33
+            },
+            {
+              "start": 6,
+              "end": 6.16,
+              "from": 33,
+              "to": 34
+            },
+            {
+              "start": 6.24,
+              "end": 6.64,
+              "from": 34,
+              "to": 37
+            },
+            {
+              "start": 6.88,
+              "end": 7.04,
+              "from": 37,
+              "to": 38
+            },
+            {
+              "start": 7.04,
+              "end": 7.32,
+              "from": 38,
+              "to": 40
+            },
+            {
+              "start": 7.32,
+              "end": 7.36,
+              "from": 40,
+              "to": 41
+            },
+            {
+              "start": 7.36,
+              "end": 7.44,
+              "from": 41,
+              "to": 42
+            },
+            {
+              "start": 7.44,
+              "end": 7.64,
+              "from": 42,
+              "to": 44
+            },
+            {
+              "start": 7.962,
+              "end": 8.282,
+              "from": 45,
+              "to": 47
+            },
+            {
+              "start": 8.442,
+              "end": 8.482,
+              "from": 47,
+              "to": 48
+            },
+            {
+              "start": 8.882,
+              "end": 9.082,
+              "from": 48,
+              "to": 49
+            },
+            {
+              "start": 9.122,
+              "end": 9.162,
+              "from": 49,
+              "to": 50
+            },
+            {
+              "start": 9.402,
+              "end": 9.562,
+              "from": 50,
+              "to": 51
+            },
+            {
+              "start": 9.562,
+              "end": 9.762,
+              "from": 51,
+              "to": 53
+            },
+            {
+              "start": 9.762,
+              "end": 9.962,
+              "from": 53,
+              "to": 55
+            },
+            {
+              "start": 10.002,
+              "end": 10.122,
+              "from": 55,
+              "to": 56
+            },
+            {
+              "start": 10.122,
+              "end": 10.362,
+              "from": 56,
+              "to": 57
+            },
+            {
+              "start": 10.562,
+              "end": 10.722,
+              "from": 58,
+              "to": 59
+            },
+            {
+              "start": 10.722,
+              "end": 10.882,
+              "from": 59,
+              "to": 61
+            },
+            {
+              "start": 10.882,
+              "end": 10.962,
+              "from": 61,
+              "to": 62
+            },
+            {
+              "start": 10.962,
+              "end": 11.082,
+              "from": 62,
+              "to": 64
+            }
+          ]
+        },
+        "waiting": {
+          "title": "待って、待って",
+          "text": "次の日、農夫はくわを置き、切り株のそばにすわりました。\n日がのぼり、日がしずみました。あぜ道にはウサギの耳ひとつ見えません。",
+          "narration": "immersive/media/ja-page-waiting.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.68,
+              "from": 0,
+              "to": 1
+            },
+            {
+              "start": 0.96,
+              "end": 1,
+              "from": 1,
+              "to": 2
+            },
+            {
+              "start": 1,
+              "end": 1.04,
+              "from": 2,
+              "to": 3
+            },
+            {
+              "start": 1.04,
+              "end": 1.32,
+              "from": 4,
+              "to": 6
+            },
+            {
+              "start": 1.44,
+              "end": 1.56,
+              "from": 6,
+              "to": 7
+            },
+            {
+              "start": 1.64,
+              "end": 1.68,
+              "from": 7,
+              "to": 8
+            },
+            {
+              "start": 1.92,
+              "end": 1.96,
+              "from": 8,
+              "to": 9
+            },
+            {
+              "start": 2.04,
+              "end": 2.16,
+              "from": 9,
+              "to": 10
+            },
+            {
+              "start": 2.16,
+              "end": 2.36,
+              "from": 10,
+              "to": 11
+            },
+            {
+              "start": 2.36,
+              "end": 2.48,
+              "from": 11,
+              "to": 12
+            },
+            {
+              "start": 2.72,
+              "end": 3.12,
+              "from": 13,
+              "to": 16
+            },
+            {
+              "start": 3.36,
+              "end": 3.52,
+              "from": 16,
+              "to": 17
+            },
+            {
+              "start": 3.52,
+              "end": 3.8,
+              "from": 17,
+              "to": 19
+            },
+            {
+              "start": 3.8,
+              "end": 3.92,
+              "from": 19,
+              "to": 20
+            },
+            {
+              "start": 3.92,
+              "end": 4.04,
+              "from": 20,
+              "to": 21
+            },
+            {
+              "start": 4.04,
+              "end": 4.28,
+              "from": 21,
+              "to": 23
+            },
+            {
+              "start": 4.28,
+              "end": 4.32,
+              "from": 23,
+              "to": 24
+            },
+            {
+              "start": 4.32,
+              "end": 4.48,
+              "from": 24,
+              "to": 26
+            },
+            {
+              "start": 5.56,
+              "end": 5.64,
+              "from": 28,
+              "to": 29
+            },
+            {
+              "start": 5.76,
+              "end": 5.92,
+              "from": 29,
+              "to": 30
+            },
+            {
+              "start": 5.92,
+              "end": 6.48,
+              "from": 30,
+              "to": 33
+            },
+            {
+              "start": 6.72,
+              "end": 6.8,
+              "from": 34,
+              "to": 35
+            },
+            {
+              "start": 6.88,
+              "end": 7.04,
+              "from": 35,
+              "to": 36
+            },
+            {
+              "start": 7.16,
+              "end": 7.2,
+              "from": 36,
+              "to": 37
+            },
+            {
+              "start": 7.4,
+              "end": 7.6,
+              "from": 37,
+              "to": 39
+            },
+            {
+              "start": 7.6,
+              "end": 7.68,
+              "from": 39,
+              "to": 40
+            },
+            {
+              "start": 7.68,
+              "end": 7.84,
+              "from": 40,
+              "to": 42
+            },
+            {
+              "start": 8.702,
+              "end": 9.422,
+              "from": 43,
+              "to": 46
+            },
+            {
+              "start": 9.502,
+              "end": 9.702,
+              "from": 46,
+              "to": 47
+            },
+            {
+              "start": 9.702,
+              "end": 9.822,
+              "from": 47,
+              "to": 48
+            },
+            {
+              "start": 10.022,
+              "end": 10.462,
+              "from": 48,
+              "to": 51
+            },
+            {
+              "start": 10.502,
+              "end": 10.662,
+              "from": 51,
+              "to": 52
+            },
+            {
+              "start": 10.702,
+              "end": 10.822,
+              "from": 52,
+              "to": 53
+            },
+            {
+              "start": 11.102,
+              "end": 11.382,
+              "from": 53,
+              "to": 56
+            },
+            {
+              "start": 11.422,
+              "end": 11.742,
+              "from": 56,
+              "to": 58
+            },
+            {
+              "start": 11.742,
+              "end": 11.782,
+              "from": 58,
+              "to": 59
+            },
+            {
+              "start": 11.782,
+              "end": 11.942,
+              "from": 59,
+              "to": 61
+            }
+          ]
+        },
+        "weeds": {
+          "title": "雑草がのびる",
+          "text": "一日たっても、また一日たっても、切り株にはウサギが来ません。\n農夫のうしろでは、雑草が稲の苗よりも高くなっていました。",
+          "narration": "immersive/media/ja-page-weeds.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.36,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.64,
+              "end": 0.68,
+              "from": 2,
+              "to": 3
+            },
+            {
+              "start": 0.68,
+              "end": 0.92,
+              "from": 3,
+              "to": 5
+            },
+            {
+              "start": 0.92,
+              "end": 1.04,
+              "from": 5,
+              "to": 6
+            },
+            {
+              "start": 1.44,
+              "end": 1.76,
+              "from": 7,
+              "to": 9
+            },
+            {
+              "start": 1.8,
+              "end": 2.2,
+              "from": 9,
+              "to": 11
+            },
+            {
+              "start": 2.36,
+              "end": 2.44,
+              "from": 11,
+              "to": 12
+            },
+            {
+              "start": 2.52,
+              "end": 2.68,
+              "from": 12,
+              "to": 14
+            },
+            {
+              "start": 2.68,
+              "end": 2.84,
+              "from": 14,
+              "to": 15
+            },
+            {
+              "start": 3.2,
+              "end": 3.64,
+              "from": 16,
+              "to": 19
+            },
+            {
+              "start": 3.92,
+              "end": 4.08,
+              "from": 19,
+              "to": 20
+            },
+            {
+              "start": 4.08,
+              "end": 4.16,
+              "from": 20,
+              "to": 21
+            },
+            {
+              "start": 4.24,
+              "end": 4.6,
+              "from": 21,
+              "to": 24
+            },
+            {
+              "start": 4.6,
+              "end": 4.76,
+              "from": 24,
+              "to": 25
+            },
+            {
+              "start": 4.8,
+              "end": 4.96,
+              "from": 25,
+              "to": 26
+            },
+            {
+              "start": 4.96,
+              "end": 5.04,
+              "from": 26,
+              "to": 27
+            },
+            {
+              "start": 5.04,
+              "end": 5.16,
+              "from": 27,
+              "to": 29
+            },
+            {
+              "start": 6.24,
+              "end": 6.64,
+              "from": 31,
+              "to": 33
+            },
+            {
+              "start": 6.72,
+              "end": 6.88,
+              "from": 33,
+              "to": 34
+            },
+            {
+              "start": 6.88,
+              "end": 6.96,
+              "from": 34,
+              "to": 36
+            },
+            {
+              "start": 6.96,
+              "end": 7.16,
+              "from": 36,
+              "to": 37
+            },
+            {
+              "start": 7.24,
+              "end": 7.56,
+              "from": 37,
+              "to": 39
+            },
+            {
+              "start": 7.76,
+              "end": 8.2,
+              "from": 40,
+              "to": 42
+            },
+            {
+              "start": 8.28,
+              "end": 8.44,
+              "from": 42,
+              "to": 43
+            },
+            {
+              "start": 8.56,
+              "end": 8.6,
+              "from": 43,
+              "to": 44
+            },
+            {
+              "start": 8.88,
+              "end": 9.04,
+              "from": 44,
+              "to": 45
+            },
+            {
+              "start": 9.08,
+              "end": 9.12,
+              "from": 45,
+              "to": 46
+            },
+            {
+              "start": 9.48,
+              "end": 9.64,
+              "from": 46,
+              "to": 48
+            },
+            {
+              "start": 9.64,
+              "end": 9.76,
+              "from": 48,
+              "to": 49
+            },
+            {
+              "start": 9.76,
+              "end": 10,
+              "from": 49,
+              "to": 50
+            },
+            {
+              "start": 10.08,
+              "end": 10.24,
+              "from": 50,
+              "to": 51
+            },
+            {
+              "start": 10.24,
+              "end": 10.28,
+              "from": 51,
+              "to": 52
+            },
+            {
+              "start": 10.28,
+              "end": 10.4,
+              "from": 52,
+              "to": 54
+            },
+            {
+              "start": 10.4,
+              "end": 10.52,
+              "from": 54,
+              "to": 56
+            },
+            {
+              "start": 10.52,
+              "end": 10.64,
+              "from": 56,
+              "to": 58
+            }
+          ]
+        },
+        "harvest": {
+          "title": "秋が来た",
+          "text": "近所の人たちは、金色の稲穂をたばねていました。農夫には何もとれませんでした。\n農夫はやっと気づきました。ウサギを見つけたのはたまたまです。お米をとるには、自分で育てることが大切です。",
+          "narration": "immersive/media/ja-page-harvest.mp3",
+          "cues": [
+            {
+              "start": 0.04,
+              "end": 0.36,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.48,
+              "end": 0.6,
+              "from": 2,
+              "to": 3
+            },
+            {
+              "start": 0.6,
+              "end": 0.76,
+              "from": 3,
+              "to": 4
+            },
+            {
+              "start": 0.76,
+              "end": 1,
+              "from": 4,
+              "to": 6
+            },
+            {
+              "start": 1,
+              "end": 1.12,
+              "from": 6,
+              "to": 7
+            },
+            {
+              "start": 1.48,
+              "end": 1.96,
+              "from": 8,
+              "to": 10
+            },
+            {
+              "start": 1.96,
+              "end": 2.08,
+              "from": 10,
+              "to": 11
+            },
+            {
+              "start": 2.16,
+              "end": 2.56,
+              "from": 11,
+              "to": 13
+            },
+            {
+              "start": 2.6,
+              "end": 2.72,
+              "from": 13,
+              "to": 14
+            },
+            {
+              "start": 2.8,
+              "end": 2.84,
+              "from": 14,
+              "to": 15
+            },
+            {
+              "start": 3,
+              "end": 3.28,
+              "from": 15,
+              "to": 17
+            },
+            {
+              "start": 3.28,
+              "end": 3.44,
+              "from": 17,
+              "to": 19
+            },
+            {
+              "start": 3.44,
+              "end": 3.48,
+              "from": 19,
+              "to": 20
+            },
+            {
+              "start": 3.48,
+              "end": 3.6,
+              "from": 20,
+              "to": 22
+            },
+            {
+              "start": 4.72,
+              "end": 5.08,
+              "from": 23,
+              "to": 25
+            },
+            {
+              "start": 5.24,
+              "end": 5.4,
+              "from": 25,
+              "to": 26
+            },
+            {
+              "start": 5.4,
+              "end": 5.52,
+              "from": 26,
+              "to": 27
+            },
+            {
+              "start": 5.52,
+              "end": 5.72,
+              "from": 27,
+              "to": 28
+            },
+            {
+              "start": 5.72,
+              "end": 5.88,
+              "from": 28,
+              "to": 29
+            },
+            {
+              "start": 6,
+              "end": 6.04,
+              "from": 29,
+              "to": 30
+            },
+            {
+              "start": 6.16,
+              "end": 6.32,
+              "from": 30,
+              "to": 31
+            },
+            {
+              "start": 6.32,
+              "end": 6.36,
+              "from": 31,
+              "to": 32
+            },
+            {
+              "start": 6.36,
+              "end": 6.52,
+              "from": 32,
+              "to": 34
+            },
+            {
+              "start": 6.52,
+              "end": 6.56,
+              "from": 34,
+              "to": 35
+            },
+            {
+              "start": 6.56,
+              "end": 6.72,
+              "from": 35,
+              "to": 37
+            },
+            {
+              "start": 7.862,
+              "end": 8.262,
+              "from": 39,
+              "to": 41
+            },
+            {
+              "start": 8.422,
+              "end": 8.582,
+              "from": 41,
+              "to": 42
+            },
+            {
+              "start": 8.582,
+              "end": 8.942,
+              "from": 42,
+              "to": 45
+            },
+            {
+              "start": 8.942,
+              "end": 9.062,
+              "from": 45,
+              "to": 46
+            },
+            {
+              "start": 9.062,
+              "end": 9.222,
+              "from": 46,
+              "to": 47
+            },
+            {
+              "start": 9.222,
+              "end": 9.342,
+              "from": 47,
+              "to": 48
+            },
+            {
+              "start": 9.342,
+              "end": 9.382,
+              "from": 48,
+              "to": 49
+            },
+            {
+              "start": 9.382,
+              "end": 9.542,
+              "from": 49,
+              "to": 51
+            },
+            {
+              "start": 10.502,
+              "end": 10.902,
+              "from": 52,
+              "to": 55
+            },
+            {
+              "start": 11.022,
+              "end": 11.142,
+              "from": 55,
+              "to": 56
+            },
+            {
+              "start": 11.142,
+              "end": 11.222,
+              "from": 56,
+              "to": 57
+            },
+            {
+              "start": 11.222,
+              "end": 11.462,
+              "from": 57,
+              "to": 59
+            },
+            {
+              "start": 11.462,
+              "end": 11.622,
+              "from": 59,
+              "to": 60
+            },
+            {
+              "start": 11.622,
+              "end": 11.702,
+              "from": 60,
+              "to": 61
+            },
+            {
+              "start": 11.702,
+              "end": 11.822,
+              "from": 61,
+              "to": 62
+            },
+            {
+              "start": 11.902,
+              "end": 12.462,
+              "from": 62,
+              "to": 66
+            },
+            {
+              "start": 12.462,
+              "end": 12.702,
+              "from": 66,
+              "to": 68
+            },
+            {
+              "start": 13.382,
+              "end": 13.622,
+              "from": 69,
+              "to": 70
+            },
+            {
+              "start": 13.622,
+              "end": 13.942,
+              "from": 70,
+              "to": 71
+            },
+            {
+              "start": 13.982,
+              "end": 14.142,
+              "from": 71,
+              "to": 72
+            },
+            {
+              "start": 14.142,
+              "end": 14.462,
+              "from": 72,
+              "to": 74
+            },
+            {
+              "start": 14.462,
+              "end": 14.622,
+              "from": 74,
+              "to": 75
+            },
+            {
+              "start": 14.622,
+              "end": 14.782,
+              "from": 75,
+              "to": 76
+            },
+            {
+              "start": 15.062,
+              "end": 15.302,
+              "from": 77,
+              "to": 79
+            },
+            {
+              "start": 15.302,
+              "end": 15.422,
+              "from": 79,
+              "to": 80
+            },
+            {
+              "start": 15.502,
+              "end": 16.142,
+              "from": 80,
+              "to": 83
+            },
+            {
+              "start": 16.142,
+              "end": 16.302,
+              "from": 83,
+              "to": 85
+            },
+            {
+              "start": 16.302,
+              "end": 16.422,
+              "from": 85,
+              "to": 86
+            },
+            {
+              "start": 16.422,
+              "end": 16.782,
+              "from": 86,
+              "to": 88
+            },
+            {
+              "start": 16.822,
+              "end": 17.022,
+              "from": 88,
+              "to": 90
+            }
+          ]
+        },
+        "ending": {
+          "title": "考えてみよう",
+          "text": "もしきみが農夫なら、明日は何をする？",
+          "narration": "immersive/media/ja-page-ending.mp3",
+          "cues": [
+            {
+              "start": 0,
+              "end": 0.08,
+              "from": 0,
+              "to": 2
+            },
+            {
+              "start": 0.08,
+              "end": 0.44,
+              "from": 2,
+              "to": 4
+            },
+            {
+              "start": 0.44,
+              "end": 0.6,
+              "from": 4,
+              "to": 5
+            },
+            {
+              "start": 0.72,
+              "end": 1.12,
+              "from": 5,
+              "to": 7
+            },
+            {
+              "start": 1.24,
+              "end": 1.48,
+              "from": 7,
+              "to": 9
+            },
+            {
+              "start": 1.84,
+              "end": 2.08,
+              "from": 10,
+              "to": 12
+            },
+            {
+              "start": 2.08,
+              "end": 2.28,
+              "from": 12,
+              "to": 13
+            },
+            {
+              "start": 2.28,
+              "end": 2.52,
+              "from": 13,
+              "to": 14
+            },
+            {
+              "start": 2.52,
+              "end": 2.68,
+              "from": 14,
+              "to": 15
+            },
+            {
+              "start": 2.68,
+              "end": 2.84,
+              "from": 15,
+              "to": 17
+            }
+          ]
+        }
+      }
+    }
+  },
+  "vocab": [
+    {
+      "id": "stump",
+      "pageId": "cover",
+      "target": "stump",
+      "labels": {
+        "zh": {
+          "word": "树桩",
+          "gloss": "树被砍倒后，留在地面上的那一截。",
+          "pronunciation": "shù zhuāng",
+          "audio": "immersive/media/zh-word-stump.mp3"
+        },
+        "en": {
+          "word": "tree stump",
+          "gloss": "The short piece of a tree still in the ground after it is cut down.",
+          "pronunciation": "/ˈtriː stʌmp/",
+          "audio": "immersive/media/en-word-stump.mp3"
+        },
+        "fr": {
+          "word": "souche",
+          "gloss": "Le morceau d’un arbre qui reste dans le sol quand on le coupe.",
+          "pronunciation": "/suʃ/",
+          "audio": "immersive/media/fr-word-stump.mp3"
+        },
+        "es": {
+          "word": "tocón",
+          "gloss": "El trozo de árbol que queda en el suelo después de cortarlo.",
+          "pronunciation": "/toˈkon/",
+          "audio": "immersive/media/es-word-stump.mp3"
+        },
+        "ja": {
+          "word": "切り株",
+          "gloss": "木を切ったあと、地面に残った部分。",
+          "pronunciation": "きりかぶ",
+          "audio": "immersive/media/ja-word-stump.mp3"
+        }
+      }
+    },
+    {
+      "id": "hoe",
+      "pageId": "field",
+      "target": "hoe",
+      "labels": {
+        "zh": {
+          "word": "锄头",
+          "gloss": "农夫用来松土、除草的农具。",
+          "pronunciation": "chú tou",
+          "audio": "immersive/media/zh-word-hoe.mp3"
+        },
+        "en": {
+          "word": "hoe",
+          "gloss": "A garden tool for loosening soil or pulling up weeds.",
+          "pronunciation": "/hoʊ/",
+          "audio": "immersive/media/en-word-hoe.mp3"
+        },
+        "fr": {
+          "word": "houe",
+          "gloss": "Un outil qui sert à remuer la terre et enlever les herbes.",
+          "pronunciation": "/u/",
+          "audio": "immersive/media/fr-word-hoe.mp3"
+        },
+        "es": {
+          "word": "azada",
+          "gloss": "Una herramienta para remover la tierra o quitar la maleza.",
+          "pronunciation": "/aˈsaða/",
+          "audio": "immersive/media/es-word-hoe.mp3"
+        },
+        "ja": {
+          "word": "くわ",
+          "gloss": "土をやわらかくしたり、草を取ったりする道具。",
+          "pronunciation": "くわ",
+          "audio": "immersive/media/ja-word-hoe.mp3"
+        }
+      }
+    },
+    {
+      "id": "seedling",
+      "pageId": "field",
+      "target": "seedling",
+      "labels": {
+        "zh": {
+          "word": "禾苗",
+          "gloss": "刚长出来不久的小稻苗。",
+          "pronunciation": "hé miáo",
+          "audio": "immersive/media/zh-word-seedling.mp3"
+        },
+        "en": {
+          "word": "rice seedlings",
+          "gloss": "Young rice plants that are just starting to grow.",
+          "pronunciation": "/raɪs ˈsiːdlɪŋz/",
+          "audio": "immersive/media/en-word-seedling.mp3"
+        },
+        "fr": {
+          "word": "pousses de riz",
+          "gloss": "De tout jeunes plants de riz.",
+          "pronunciation": "/pus də ʁi/",
+          "audio": "immersive/media/fr-word-seedling.mp3"
+        },
+        "es": {
+          "word": "brotes de arroz",
+          "gloss": "Plantitas de arroz que apenas empiezan a crecer.",
+          "pronunciation": "/ˈbɾotes ðe aˈros/",
+          "audio": "immersive/media/es-word-seedling.mp3"
+        },
+        "ja": {
+          "word": "稲の苗",
+          "gloss": "芽が出て、少し育ったばかりの稲。",
+          "pronunciation": "いねのなえ",
+          "audio": "immersive/media/ja-word-seedling.mp3"
+        }
+      }
+    },
+    {
+      "id": "rabbit",
+      "pageId": "rabbit",
+      "target": "rabbit",
+      "labels": {
+        "zh": {
+          "word": "野兔",
+          "gloss": "生活在野外、跑得很快的兔子。",
+          "pronunciation": "yě tù",
+          "audio": "immersive/media/zh-word-rabbit.mp3"
+        },
+        "en": {
+          "word": "wild rabbit",
+          "gloss": "A fast little animal with long ears that lives outdoors.",
+          "pronunciation": "/waɪld ˈræbɪt/",
+          "audio": "immersive/media/en-word-rabbit.mp3"
+        },
+        "fr": {
+          "word": "lapin sauvage",
+          "gloss": "Un petit animal aux longues oreilles qui vit dans la nature.",
+          "pronunciation": "/lapɛ̃ sovaʒ/",
+          "audio": "immersive/media/fr-word-rabbit.mp3"
+        },
+        "es": {
+          "word": "conejo silvestre",
+          "gloss": "Un animal de orejas largas que vive libre en la naturaleza.",
+          "pronunciation": "/koˈnexo silˈβestɾe/",
+          "audio": "immersive/media/es-word-rabbit.mp3"
+        },
+        "ja": {
+          "word": "野ウサギ",
+          "gloss": "野原にすむ、耳が長くて走るのが速いウサギ。",
+          "pronunciation": "のうさぎ",
+          "audio": "immersive/media/ja-word-rabbit.mp3"
+        }
+      }
+    },
+    {
+      "id": "ridge",
+      "pageId": "waiting",
+      "target": "ridge",
+      "labels": {
+        "zh": {
+          "word": "田埂",
+          "gloss": "田边稍微高起来、可以走过去的小路。",
+          "pronunciation": "tián gěng",
+          "audio": "immersive/media/zh-word-ridge.mp3"
+        },
+        "en": {
+          "word": "field path",
+          "gloss": "A little raised path along the edge of a field.",
+          "pronunciation": "/fiːld pæθ/",
+          "audio": "immersive/media/en-word-ridge.mp3"
+        },
+        "fr": {
+          "word": "sentier",
+          "gloss": "Un petit chemin au bord d’un champ.",
+          "pronunciation": "/sɑ̃tje/",
+          "audio": "immersive/media/fr-word-ridge.mp3"
+        },
+        "es": {
+          "word": "sendero",
+          "gloss": "Un caminito junto al borde del campo.",
+          "pronunciation": "/senˈdeɾo/",
+          "audio": "immersive/media/es-word-ridge.mp3"
+        },
+        "ja": {
+          "word": "あぜ道",
+          "gloss": "田んぼのふちにある細い道。",
+          "pronunciation": "あぜみち",
+          "audio": "immersive/media/ja-word-ridge.mp3"
+        }
+      }
+    },
+    {
+      "id": "weeds",
+      "pageId": "weeds",
+      "target": "weeds",
+      "labels": {
+        "zh": {
+          "word": "杂草",
+          "gloss": "没有人种，却自己长在田里的草。",
+          "pronunciation": "zá cǎo",
+          "audio": "immersive/media/zh-word-weeds.mp3"
+        },
+        "en": {
+          "word": "weeds",
+          "gloss": "Plants that grow where someone wants other plants to grow.",
+          "pronunciation": "/wiːdz/",
+          "audio": "immersive/media/en-word-weeds.mp3"
+        },
+        "fr": {
+          "word": "mauvaises herbes",
+          "gloss": "Des plantes qui poussent toutes seules là où on cultive autre chose.",
+          "pronunciation": "/movɛz ɛʁb/",
+          "audio": "immersive/media/fr-word-weeds.mp3"
+        },
+        "es": {
+          "word": "maleza",
+          "gloss": "Plantas que crecen solas donde queremos sembrar otras cosas.",
+          "pronunciation": "/maˈlesa/",
+          "audio": "immersive/media/es-word-weeds.mp3"
+        },
+        "ja": {
+          "word": "雑草",
+          "gloss": "人が植えなくても、畑などに生えてくる草。",
+          "pronunciation": "ざっそう",
+          "audio": "immersive/media/ja-word-weeds.mp3"
+        }
+      }
+    },
+    {
+      "id": "rice",
+      "pageId": "harvest",
+      "target": "rice",
+      "labels": {
+        "zh": {
+          "word": "稻谷",
+          "gloss": "从稻子上收下来的、外面还包着壳的米粒。",
+          "pronunciation": "dào gǔ",
+          "audio": "immersive/media/zh-word-rice.mp3"
+        },
+        "en": {
+          "word": "rice",
+          "gloss": "Grains that grow on a rice plant.",
+          "pronunciation": "/raɪs/",
+          "audio": "immersive/media/en-word-rice.mp3"
+        },
+        "fr": {
+          "word": "riz",
+          "gloss": "De petits grains qui poussent sur des plants de riz.",
+          "pronunciation": "/ʁi/",
+          "audio": "immersive/media/fr-word-rice.mp3"
+        },
+        "es": {
+          "word": "arroz",
+          "gloss": "Los granos que crecen en la planta del arroz.",
+          "pronunciation": "/aˈros/",
+          "audio": "immersive/media/es-word-rice.mp3"
+        },
+        "ja": {
+          "word": "稲穂",
+          "gloss": "稲の先に、米のつぶが集まっているところ。",
+          "pronunciation": "いなほ",
+          "audio": "immersive/media/ja-word-rice.mp3"
+        }
+      }
+    },
+    {
+      "id": "luck",
+      "pageId": "harvest",
+      "target": "farmer",
+      "labels": {
+        "zh": {
+          "word": "碰巧",
+          "gloss": "没有事先安排，刚好遇到了。",
+          "pronunciation": "pèng qiǎo",
+          "audio": "immersive/media/zh-word-luck.mp3"
+        },
+        "en": {
+          "word": "luck",
+          "gloss": "Something that happens by chance.",
+          "pronunciation": "/lʌk/",
+          "audio": "immersive/media/en-word-luck.mp3"
+        },
+        "fr": {
+          "word": "par hasard",
+          "gloss": "Quelque chose qui arrive sans qu’on l’ait prévu.",
+          "pronunciation": "/paʁ azaʁ/",
+          "audio": "immersive/media/fr-word-luck.mp3"
+        },
+        "es": {
+          "word": "por casualidad",
+          "gloss": "Algo que pasa sin que lo hayamos planeado.",
+          "pronunciation": "/poɾ kaswaliˈðað/",
+          "audio": "immersive/media/es-word-luck.mp3"
+        },
+        "ja": {
+          "word": "たまたま",
+          "gloss": "計画していないのに、ちょうどそうなったこと。",
+          "pronunciation": "たまたま",
+          "audio": "immersive/media/ja-word-luck.mp3"
+        }
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "work",
+      "prompt": {
+        "zh": "农夫每天一早去田里做什么？",
+        "en": "What did the farmer do in the field each morning?",
+        "fr": "Que faisait le paysan au champ chaque matin ?",
+        "es": "¿Qué hacía el campesino en el campo cada mañana?",
+        "ja": "農夫は毎朝、畑で何をしましたか？"
+      },
+      "audio": {
+        "zh": "immersive/media/zh-quiz-work.mp3",
+        "en": "immersive/media/en-quiz-work.mp3",
+        "fr": "immersive/media/fr-quiz-work.mp3",
+        "es": "immersive/media/es-quiz-work.mp3",
+        "ja": "immersive/media/ja-quiz-work.mp3"
+      },
+      "options": [
+        {
+          "id": "harvest",
+          "label": {
+            "zh": "捆稻谷",
+            "en": "Tie up rice bundles",
+            "fr": "Attacher les gerbes",
+            "es": "Atar los manojos",
+            "ja": "稲穂をたばねる"
+          },
+          "image": "book/media/harvest.webp"
+        },
+        {
+          "id": "dig",
+          "label": {
+            "zh": "用锄头松土",
+            "en": "Loosen the soil with his hoe",
+            "fr": "Remuer la terre avec sa houe",
+            "es": "Remover la tierra con su azada",
+            "ja": "くわで土をたがやす"
+          },
+          "image": "book/media/field.webp"
+        },
+        {
+          "id": "wait",
+          "label": {
+            "zh": "坐着等兔子",
+            "en": "Sit and wait for a rabbit",
+            "fr": "S’asseoir et attendre un lapin",
+            "es": "Sentarse a esperar un conejo",
+            "ja": "すわってウサギを待つ"
+          },
+          "image": "book/media/waiting.webp"
+        }
+      ],
+      "answer": "dig",
+      "feedback": {
+        "zh": "农夫每天都用锄头把田里的土松一松。",
+        "en": "The farmer used his hoe to loosen the soil each morning.",
+        "fr": "Chaque matin, le paysan remuait la terre avec sa houe.",
+        "es": "Cada mañana, el campesino removía la tierra con su azada.",
+        "ja": "農夫は毎朝、くわで畑の土をたがやしました。"
+      },
+      "feedbackAudio": {
+        "zh": "immersive/media/zh-feedback-work.mp3",
+        "en": "immersive/media/en-feedback-work.mp3",
+        "fr": "immersive/media/fr-feedback-work.mp3",
+        "es": "immersive/media/es-feedback-work.mp3",
+        "ja": "immersive/media/ja-feedback-work.mp3"
+      }
+    },
+    {
+      "id": "crash",
+      "prompt": {
+        "zh": "野兔撞到了什么？",
+        "en": "What did the rabbit run into?",
+        "fr": "Contre quoi le lapin s’est-il cogné ?",
+        "es": "¿Con qué chocó el conejo?",
+        "ja": "ウサギは何にぶつかりましたか？"
+      },
+      "audio": {
+        "zh": "immersive/media/zh-quiz-crash.mp3",
+        "en": "immersive/media/en-quiz-crash.mp3",
+        "fr": "immersive/media/fr-quiz-crash.mp3",
+        "es": "immersive/media/es-quiz-crash.mp3",
+        "ja": "immersive/media/ja-quiz-crash.mp3"
+      },
+      "options": [
+        {
+          "id": "stump",
+          "label": {
+            "zh": "一截树桩",
+            "en": "A tree stump",
+            "fr": "Une souche",
+            "es": "Un tocón",
+            "ja": "切り株"
+          },
+          "image": "book/media/rabbit.webp"
+        },
+        {
+          "id": "rice",
+          "label": {
+            "zh": "一捆稻谷",
+            "en": "A bundle of rice",
+            "fr": "Une gerbe de riz",
+            "es": "Un manojo de arroz",
+            "ja": "稲穂のたば"
+          },
+          "image": "book/media/harvest.webp"
+        },
+        {
+          "id": "seedlings",
+          "label": {
+            "zh": "一排禾苗",
+            "en": "A row of rice seedlings",
+            "fr": "Une rangée de pousses de riz",
+            "es": "Una fila de brotes de arroz",
+            "ja": "ならんだ稲の苗"
+          },
+          "image": "book/media/field.webp"
+        }
+      ],
+      "answer": "stump",
+      "feedback": {
+        "zh": "砰！兔子一头撞上了田边的树桩。",
+        "en": "Thump! The rabbit hit the stump beside the field.",
+        "fr": "Boum ! Le lapin a heurté la souche au bord du champ.",
+        "es": "¡Pum! El conejo chocó con el tocón junto al campo.",
+        "ja": "ドン！ ウサギは畑のそばの切り株にぶつかりました。"
+      },
+      "feedbackAudio": {
+        "zh": "immersive/media/zh-feedback-crash.mp3",
+        "en": "immersive/media/en-feedback-crash.mp3",
+        "fr": "immersive/media/fr-feedback-crash.mp3",
+        "es": "immersive/media/es-feedback-crash.mp3",
+        "ja": "immersive/media/ja-feedback-crash.mp3"
+      }
+    },
+    {
+      "id": "next-day",
+      "prompt": {
+        "zh": "捡到兔子后的第二天，农夫做了什么？",
+        "en": "What did the farmer do the day after he found the rabbit?",
+        "fr": "Qu’a fait le paysan le lendemain de sa trouvaille ?",
+        "es": "¿Qué hizo el campesino al día siguiente de encontrar al conejo?",
+        "ja": "ウサギを見つけた次の日、農夫は何をしましたか？"
+      },
+      "audio": {
+        "zh": "immersive/media/zh-quiz-next-day.mp3",
+        "en": "immersive/media/en-quiz-next-day.mp3",
+        "fr": "immersive/media/fr-quiz-next-day.mp3",
+        "es": "immersive/media/es-quiz-next-day.mp3",
+        "ja": "immersive/media/ja-quiz-next-day.mp3"
+      },
+      "options": [
+        {
+          "id": "work",
+          "label": {
+            "zh": "照常下地干活",
+            "en": "Work in the field as usual",
+            "fr": "Travailler au champ comme d’habitude",
+            "es": "Trabajar en el campo como siempre",
+            "ja": "いつもどおり畑で働く"
+          },
+          "image": "book/media/field.webp"
+        },
+        {
+          "id": "carry",
+          "label": {
+            "zh": "带着兔子回家",
+            "en": "Carry the rabbit home",
+            "fr": "Rapporter le lapin à la maison",
+            "es": "Llevar al conejo a casa",
+            "ja": "ウサギを家へつれて帰る"
+          },
+          "image": "book/media/luck.webp"
+        },
+        {
+          "id": "wait",
+          "label": {
+            "zh": "坐在树桩旁等",
+            "en": "Sit and wait by the stump",
+            "fr": "S’asseoir près de la souche et attendre",
+            "es": "Sentarse junto al tocón y esperar",
+            "ja": "切り株のそばで、すわって待つ"
+          },
+          "image": "book/media/waiting.webp"
+        }
+      ],
+      "answer": "wait",
+      "feedback": {
+        "zh": "他把锄头搁在一边，坐在树桩旁等。",
+        "en": "He set his hoe aside and waited by the stump.",
+        "fr": "Il a posé sa houe de côté et a attendu près de la souche.",
+        "es": "Dejó la azada a un lado y esperó junto al tocón.",
+        "ja": "くわを置いて、切り株のそばで待ちました。"
+      },
+      "feedbackAudio": {
+        "zh": "immersive/media/zh-feedback-next-day.mp3",
+        "en": "immersive/media/en-feedback-next-day.mp3",
+        "fr": "immersive/media/fr-feedback-next-day.mp3",
+        "es": "immersive/media/es-feedback-next-day.mp3",
+        "ja": "immersive/media/ja-feedback-next-day.mp3"
+      }
+    },
+    {
+      "id": "weeds",
+      "prompt": {
+        "zh": "农夫等啊等，田里后来变成什么样？",
+        "en": "What happened to the field while the farmer waited?",
+        "fr": "Qu’est-il arrivé au champ pendant que le paysan attendait ?",
+        "es": "¿Qué le pasó al campo mientras el campesino esperaba?",
+        "ja": "農夫が待っているうちに、畑はどうなりましたか？"
+      },
+      "audio": {
+        "zh": "immersive/media/zh-quiz-weeds.mp3",
+        "en": "immersive/media/en-quiz-weeds.mp3",
+        "fr": "immersive/media/fr-quiz-weeds.mp3",
+        "es": "immersive/media/es-quiz-weeds.mp3",
+        "ja": "immersive/media/ja-quiz-weeds.mp3"
+      },
+      "options": [
+        {
+          "id": "weeds",
+          "label": {
+            "zh": "杂草比禾苗还高",
+            "en": "Weeds grew taller than the rice seedlings",
+            "fr": "Les herbes ont dépassé les pousses de riz",
+            "es": "La maleza creció más que los brotes de arroz",
+            "ja": "雑草が稲の苗より高くなった"
+          },
+          "image": "book/media/weeds.webp"
+        },
+        {
+          "id": "green",
+          "label": {
+            "zh": "禾苗整整齐齐",
+            "en": "The seedlings grew in neat rows",
+            "fr": "Les pousses ont grandi en rangées bien droites",
+            "es": "Los brotes crecieron en hileras ordenadas",
+            "ja": "稲の苗がきれいにならんだ"
+          },
+          "image": "book/media/field.webp"
+        },
+        {
+          "id": "harvest",
+          "label": {
+            "zh": "满田都是金黄的稻谷",
+            "en": "The field filled with golden rice",
+            "fr": "Le champ était plein de riz doré",
+            "es": "El campo se llenó de arroz dorado",
+            "ja": "畑いっぱいに金色の稲穂が実った"
+          },
+          "image": "book/media/harvest.webp"
+        }
+      ],
+      "answer": "weeds",
+      "feedback": {
+        "zh": "农夫没有照看田地，杂草慢慢盖过了禾苗。",
+        "en": "While the field went untended, the weeds grew taller than the rice seedlings.",
+        "fr": "Le paysan ne s’occupait plus du champ. Les herbes ont dépassé les pousses de riz.",
+        "es": "Como el campesino no cuidó el campo, la maleza superó a los brotes.",
+        "ja": "畑の世話をしなかったので、雑草のほうが高くなりました。"
+      },
+      "feedbackAudio": {
+        "zh": "immersive/media/zh-feedback-weeds.mp3",
+        "en": "immersive/media/en-feedback-weeds.mp3",
+        "fr": "immersive/media/fr-feedback-weeds.mp3",
+        "es": "immersive/media/es-feedback-weeds.mp3",
+        "ja": "immersive/media/ja-feedback-weeds.mp3"
+      }
+    },
+    {
+      "id": "autumn",
+      "prompt": {
+        "zh": "到了秋天，农夫的收成怎样？",
+        "en": "What did the farmer harvest in autumn?",
+        "fr": "Qu’a récolté le paysan à l’automne ?",
+        "es": "¿Qué cosechó el campesino en otoño?",
+        "ja": "秋になって、農夫は何をとれましたか？"
+      },
+      "audio": {
+        "zh": "immersive/media/zh-quiz-autumn.mp3",
+        "en": "immersive/media/en-quiz-autumn.mp3",
+        "fr": "immersive/media/fr-quiz-autumn.mp3",
+        "es": "immersive/media/es-quiz-autumn.mp3",
+        "ja": "immersive/media/ja-quiz-autumn.mp3"
+      },
+      "options": [
+        {
+          "id": "rabbit",
+          "label": {
+            "zh": "又捡到一只兔子",
+            "en": "Another rabbit",
+            "fr": "Un autre lapin",
+            "es": "Otro conejo",
+            "ja": "もう一匹のウサギ"
+          },
+          "image": "book/media/luck.webp"
+        },
+        {
+          "id": "nothing",
+          "label": {
+            "zh": "什么也没收成",
+            "en": "Nothing at all",
+            "fr": "Rien du tout",
+            "es": "Nada",
+            "ja": "何もとれなかった"
+          },
+          "image": "book/media/harvest.webp"
+        },
+        {
+          "id": "rice",
+          "label": {
+            "zh": "种出了满满的稻谷",
+            "en": "A whole field of rice",
+            "fr": "Un champ entier de riz",
+            "es": "Un campo lleno de arroz",
+            "ja": "畑いっぱいのお米"
+          },
+          "image": "book/media/field.webp"
+        }
+      ],
+      "answer": "nothing",
+      "feedback": {
+        "zh": "农夫两手空空。他明白了，庄稼得靠自己种。",
+        "en": "He had nothing to harvest. He learned he had to grow the rice himself.",
+        "fr": "Il n’a rien récolté. Il a compris qu’il devait cultiver son riz lui-même.",
+        "es": "No cosechó nada. Entendió que tenía que cultivar el arroz él mismo.",
+        "ja": "農夫は何もとれませんでした。お米は自分で育てるものだと気づきました。"
+      },
+      "feedbackAudio": {
+        "zh": "immersive/media/zh-feedback-autumn.mp3",
+        "en": "immersive/media/en-feedback-autumn.mp3",
+        "fr": "immersive/media/fr-feedback-autumn.mp3",
+        "es": "immersive/media/es-feedback-autumn.mp3",
+        "ja": "immersive/media/ja-feedback-autumn.mp3"
+      }
+    }
+  ],
+  "pins": [
+    {
+      "id": "hat",
+      "label": {
+        "zh": "草帽",
+        "en": "Straw hat",
+        "fr": "Chapeau de paille",
+        "es": "Sombrero de paja",
+        "ja": "むぎわら帽子"
+      }
+    },
+    {
+      "id": "hoe",
+      "label": {
+        "zh": "锄头",
+        "en": "Hoe",
+        "fr": "Houe",
+        "es": "Azada",
+        "ja": "くわ"
+      }
+    },
+    {
+      "id": "ears",
+      "label": {
+        "zh": "兔耳朵",
+        "en": "Rabbit ears",
+        "fr": "Oreilles de lapin",
+        "es": "Orejas de conejo",
+        "ja": "ウサギの耳"
+      }
+    },
+    {
+      "id": "stump",
+      "label": {
+        "zh": "树桩",
+        "en": "Tree stump",
+        "fr": "Souche",
+        "es": "Tocón",
+        "ja": "切り株"
+      }
+    },
+    {
+      "id": "rice",
+      "label": {
+        "zh": "稻穗",
+        "en": "Heads of rice",
+        "fr": "Épis de riz",
+        "es": "Espigas de arroz",
+        "ja": "稲穂"
+      }
+    }
+  ],
+  "quizCorrectAudio": {
+    "zh": "immersive/media/zh-quiz-correct.mp3",
+    "en": "immersive/media/en-quiz-correct.mp3",
+    "fr": "immersive/media/fr-quiz-correct.mp3",
+    "es": "immersive/media/es-quiz-correct.mp3",
+    "ja": "immersive/media/ja-quiz-correct.mp3"
+  }
+}

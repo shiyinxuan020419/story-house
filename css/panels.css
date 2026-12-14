@@ -1,0 +1,409 @@
+/* Keep the bookmark and close button in view as the paper scrolls. */
+#room-dialog {
+  --room-ink:#49311f; --room-muted:#735439; --pine:#315f4f; --rouge:#ac422d;
+  --pad:clamp(13px, 3vw, 26px); --width:920px;
+  color:var(--room-ink); width:min(var(--width), 96vw); max-width:none;
+  max-height:95dvh; overflow:hidden; padding:7px;
+  background:linear-gradient(120deg,#fffbeb,#fff4d6 58%,#ffedbe);
+  border:3px solid #835436; border-radius:26px;
+  box-shadow:0 5px 0 #5b3826,0 19px 60px #170e097d,inset 0 0 0 2px #ffe2a7,inset 0 0 30px #d49c4536;
+  overflow-wrap:anywhere;
+}
+#room-dialog[open] { display:grid; grid-template: auto minmax(0,1fr) / minmax(0,1fr); }
+#room-dialog::backdrop { background:#251c19a3; backdrop-filter:blur(5px); }
+#room-dialog:has(.room-settings,.room-readers,.room-results) { --width:600px }
+#room-dialog:has(.room-collection-stack) { --width:785px }
+#room-dialog .room-dialog-head {
+  padding:9px var(--pad) 8px; background:none; color:inherit;
+  border:1px solid #d5a454; border-bottom:none; border-radius:17px 17px 0 0;
+}
+#room-dialog #dialog-title { display:flex; align-items:center; gap:13px; font-size:clamp(1.4rem,3vw,2rem) }
+#room-dialog #dialog-title::before {
+  content:"✦"; font:700 19px/39px var(--sans); color:#ffe4a2; text-align:center;
+  background:linear-gradient(90deg,#a83926,#cf573a 40%,#9f3225);
+  align-self:flex-start; flex:0 0 30px; height:48px; margin-top:-10px;
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 81%,0 100%);
+}
+#room-dialog #dialog-body {
+  min-width:0; overflow:auto; overscroll-behavior:contain; scrollbar-color:#cca46a transparent;
+  padding:10px var(--pad) 22px; border:1px solid #d5a454; border-top:none; border-radius:0 0 17px 17px;
+}
+#room-dialog button,#room-dialog select {
+  min-height:44px; padding:7px 16px; border:1px solid #dab371; border-radius:22px;
+  font-size:1rem; line-height:1.32; font-weight:650; background:linear-gradient(#fffef6,#ffe6ae);
+  color:var(--room-ink); box-shadow:inset 0 2px 0 #fff9,0 2px 0 #bc874c,0 4px 7px #9b5e2529;
+  touch-action:manipulation;
+}
+#room-dialog .room-primary,#room-dialog .room-round {
+  color:#fffbee; border-color:#9b3726; background:linear-gradient(#d9613e,#aa3929);
+  box-shadow:inset 0 2px 0 #ffab71,0 3px 0 #772f1b,0 5px 8px #662b192b;
+}
+#room-dialog button:is(.room-quiz-listen,[aria-pressed=true]:not(.room-reader)) {
+  background:linear-gradient(#477d65,#285744); color:#fffbe6; border-color:#224835;
+  box-shadow:inset 0 2px 0 #80ab82,0 2px 0 #1d4034,0 5px 8px #49351924;
+}
+#room-dialog :is(button,input,select):focus-visible { outline:3px solid var(--pine); outline-offset:3px }
+#room-dialog :is(h2,h3):focus { outline:none }
+#room-dialog button:not(:disabled):hover { filter:brightness(1.045) saturate(1.12); border-color:#ab742e }
+#room-dialog button:not(:disabled):active { transform:translateY(2px); box-shadow:inset 0 1px 6px #81441e30 }
+#room-dialog button:is(.room-chapter,.room-answer,.room-review-page,.room-vocab-item,.room-reader) {
+  padding:7px; border-radius:17px; background:#fffcf1; border-color:#e5c588;
+  box-shadow:0 2px 0 #dbb679,0 5px 9px #b7874521;
+}
+#room-dialog button:is(.room-chapter[aria-current],.room-reader[aria-pressed=true],.room-vocab-item.is-playing,.room-answer.is-correct) {
+  background:#eef6d6; color:#254e3d; border-color:#719254; box-shadow:0 0 0 2px #719254,0 5px 0 #537143;
+}
+#room-dialog :is(.room-final-actions,.room-review-actions) { justify-content:center; gap:12px }
+#room-dialog progress { accent-color:var(--pine); border-radius:20px; overflow:hidden; border:none; height:9px; background:#e9d2a6 }
+#room-dialog progress::-webkit-progress-bar { background:#e9d2a6 }
+#room-dialog progress::-webkit-progress-value { background:linear-gradient(90deg,#366347,#77a350); border-radius:20px }
+#room-dialog svg { width:23px; height:23px; fill:none; stroke:currentColor; stroke-linejoin:round; stroke-linecap:round; stroke-width:2 }
+
+/* Illustrated contents and revisit pages */
+#room-dialog .room-chapter-art { border:none; border-radius:11px; aspect-ratio:1.25; display:block }
+#room-dialog .room-chapter-number {
+  background:var(--pine); color:#fff4d8; border:2px solid #ffefbc; font-size:.92rem;
+  height:29px; width:29px; box-shadow:0 2px 5px #582f2170;
+}
+#room-dialog .room-chapter[aria-current] .room-chapter-number { background:var(--rouge) }
+#room-dialog .room-chapter-name { width:100%; gap:4px; padding:10px 4px 5px }
+#room-dialog .room-chapter-name strong { font-size:1.07rem }
+#room-dialog .room-chapter-status { font:550 .85rem/1.4 var(--sans) }
+#room-dialog :is(.room-chapter-status.is-complete,.room-reader-current)::before { content:"✓ "; color:var(--pine) }
+#room-dialog .room-review-chapters { grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px }
+#room-dialog .room-review-page { padding:8px 8px 12px }
+#room-dialog .room-review-page img { width:100%; height:clamp(80px,15vh,150px); object-fit:cover; object-position:50% 44%; border-radius:11px }
+#room-dialog .room-review-page strong { margin-top:4px }
+#room-dialog .room-review-page small { font-size:.87rem }
+
+/* Phrasebook */
+#room-dialog .room-phrasebook { padding:0 }
+#room-dialog .room-vocab-header { margin:0 0 13px; padding:0 0 12px; gap:9px 12px }
+#room-dialog .room-vocab-summary { font-size:1rem; font-weight:650; color:var(--pine) }
+#room-dialog .room-vocab-meter { width:clamp(76px,19vw,175px) }
+#room-dialog .room-vocab-status { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+#room-dialog .room-vocab-status.is-error { position:static; width:auto; height:auto; clip-path:none }
+#room-dialog .room-vocab-groups { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px 20px; align-items:start }
+#room-dialog .room-vocab-group { padding:0; background:none; border:none }
+#room-dialog .room-vocab-group:has(li + li) { grid-row:span 2 }
+#room-dialog .room-vocab-group-head { margin-bottom:7px; min-height:40px }
+#room-dialog .room-vocab-group-head h3 { font-size:1.12rem; color:var(--pine) }
+#room-dialog .room-vocab-group-head h3::before { content:"◆"; font-size:.74rem; color:#ae5a2e; margin-inline-end:8px }
+#room-dialog .room-vocab-jump { padding:0; flex-basis:40px; min-height:40px; font-size:1.25rem }
+#room-dialog .room-vocab-current { font-size:.89rem; border-radius:17px; padding:5px 10px }
+#room-dialog .room-vocab { grid-template-columns:minmax(0,1fr); gap:12px }
+#room-dialog .room-vocab-item { padding:9px 14px 9px 9px; gap:12px }
+#room-dialog .room-vocab-item:has(.room-vocab-art) { grid-template-columns:clamp(64px,10vw,98px) minmax(0,1fr) 42px }
+#room-dialog .room-vocab-art { width:100%; border:none; border-radius:12px }
+#room-dialog .room-vocab-text { gap:4px }
+#room-dialog .room-vocab-text strong { font-size:1.3rem; color:var(--room-ink) }
+#room-dialog .room-vocab-text small { font-size:.95rem; line-height:1.42 }
+#room-dialog .room-vocab-pronunciation { font-weight:650; color:#a03b25 }
+#room-dialog .room-vocab-play {
+  width:40px; height:40px; background:linear-gradient(#d76039,#af412b);
+  box-shadow:0 2px 0 #802f1c, inset 0 1px 0 #ffc290;
+}
+#room-dialog .is-playing .room-vocab-play { background:var(--pine); box-shadow:0 0 0 5px #36795333 }
+#room-dialog .room-vocab-heard { width:21px; height:21px; font-size:.8rem; background:#35604b; right:-7px; bottom:-9px }
+
+/* Three picture choices */
+#room-dialog .room-quiz { gap:clamp(12px,2vh,22px) }
+#room-dialog .room-quiz-head { flex-wrap:wrap; gap:8px 12px }
+#room-dialog .room-quiz-kicker { text-transform:none; letter-spacing:0; font-size:1rem; font-weight:650 }
+#room-dialog .room-quiz-progress { font-size:1.6rem; line-height:1; gap:5px }
+#room-dialog .room-quiz-progress .correct { color:#ffbf20; text-shadow:0 1px 0 #985524; -webkit-text-stroke:1px #ab5a18 }
+#room-dialog .room-quiz-progress .wrong { color:#b64529 }
+#room-dialog .room-quiz-listen { display:flex; gap:7px; position:relative; overflow:hidden; align-items:center }
+#room-dialog .room-quiz-audio-progress { width:80%; position:absolute; left:10%; bottom:2px; height:4px; background:none }
+#room-dialog .room-quiz-audio-progress::-webkit-progress-bar { background:none }
+#room-dialog .room-quiz-audio-progress::-webkit-progress-value { background:#ffd36d }
+#room-dialog .room-quiz h3 { text-align:center; text-wrap:balance; font-size:clamp(1.25rem,2.5vw,1.82rem) }
+#room-dialog .room-answer { position:relative; grid-template-columns:minmax(0,1fr); min-height:0; font-size:clamp(1rem,2vw,1.18rem); padding-bottom:15px; gap:12px }
+#room-dialog .room-answer-art { display:block; overflow:hidden; border-radius:12px; height:clamp(150px,32vh,300px); background:#edd2a1 }
+#room-dialog .room-answer img { display:block; height:100%; width:100% }
+#room-dialog .room-answer.is-wrong { background:#ffe2cc; color:#973723; box-shadow:0 0 0 2px #c65736,0 5px 0 #a83a22; opacity:1 }
+#room-dialog .room-answer:is(.is-correct,.is-wrong)::after {
+  content:"★"; position:absolute; top:12px; right:12px; border-radius:50%; background:#ffe696; color:#a65a13;
+  border:2px solid #fff8d1; box-shadow:0 2px 5px #60331280; font-size:1.6rem; display:grid; place-items:center; width:40px; height:40px;
+}
+#room-dialog .room-answer.is-wrong::after { content:"×"; background:var(--rouge); color:white }
+#room-dialog .room-quiz-tail { min-height:48px; justify-content:center }
+#room-dialog .room-quiz-tail button { flex-shrink:0 }
+#room-dialog .room-quiz-feedback { font-size:1.1rem; font-weight:650; color:var(--pine) }
+#room-dialog .room-quiz-feedback:empty,.room-quiz-tail:has(.room-quiz-feedback:not(:empty)) .room-quiz-hint { display:none }
+#room-dialog .room-quiz-hint { color:var(--room-muted); font-size:1.03rem }
+#room-dialog .room-results h3 { font:750 2rem var(--serif); margin:0 }
+#room-dialog .room-results .room-quiz-progress { font-size:clamp(2rem,7vw,3rem); margin:10px 0 }
+
+/* Souvenir album */
+#room-dialog .room-collection-stack { gap:14px }
+#room-dialog .room-collection-book { border:none; grid-template-columns:clamp(80px,18vw,116px) minmax(0,1fr); padding:3px; gap:22px; align-items:center; background:none }
+#room-dialog .room-collection-cover { width:100%; height:auto; aspect-ratio:4/5; transform:rotate(-3deg); box-shadow:1px 3px 0 #f6da9b,2px 5px 0 #976239,4px 7px 10px #472e2759 }
+#room-dialog .room-collection-book h3 { font-size:1.43rem }
+#room-dialog .room-collection-book p { font-size:.95rem }
+#room-dialog .room-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) }
+#room-dialog .room-stat { background:linear-gradient(150deg,#447662,#294b3c); border:none; box-shadow:0 3px 0 #1b3b30; border-radius:16px; min-width:0; padding:10px 5px; text-align:center }
+#room-dialog .room-stat strong { color:#ffe3a0 }
+#room-dialog .room-stat small { color:#fff7e4; font-size:.87rem }
+#room-dialog .room-collection-heading { font-size:1.2rem; margin-top:7px }
+#room-dialog .room-collection-heading small { display:inline-block; margin-left:12px; color:var(--room-muted); font:500 .9rem var(--sans) }
+#room-dialog .room-pin-list li { background:none; border:none; font-size:.94rem; gap:7px; align-content:start; min-height:0 }
+#room-dialog .room-pin-list canvas { width:clamp(42px,11vw,80px); height:auto }
+#room-dialog .room-pin-list .is-locked canvas { filter:sepia(.8) saturate(.55) contrast(.56); opacity:.63; outline:2px dashed #755124; outline-offset:1px }
+#room-dialog .room-pin-list .is-locked strong { color:var(--room-muted); font-size:.84rem; font-weight:500 }
+#room-dialog .room-collection-question { width:31px; height:31px; font-size:.92rem }
+#room-dialog .room-collection-question[data-solved=true] { background:var(--pine); color:#ffebaa }
+#room-dialog .room-achievement { border-radius:15px; padding:10px; background:#fff9e8 }
+#room-dialog .room-achievement.is-earned { background:#eef4d4 }
+#room-dialog .room-achievement-detail strong { font-size:1rem }
+#room-dialog .room-achievement small { font-size:.83rem; white-space:normal }
+#room-dialog .room-achievement-status { max-width:32% }
+#room-dialog .is-earned .room-achievement-mark { background:var(--pine); color:#fff3ac }
+
+/* Settings and readers */
+#room-dialog .room-settings { gap:5px }
+#room-dialog .room-settings label { min-height:52px; gap:9px; font-weight:550; padding:5px 0 }
+#room-dialog .room-settings input[type=checkbox] {
+  appearance:none; cursor:pointer; flex:0 0 54px; height:32px; padding:3px; margin:0;
+  background:#ad8e66; border-radius:18px; box-shadow:inset 0 2px 4px #50331744;
+}
+#room-dialog .room-settings input[type=checkbox]::before { content:""; display:grid; place-items:center; width:26px; height:26px; border-radius:50%; background:#fff9e7; color:var(--pine); box-shadow:0 2px 4px #33221e60 }
+#room-dialog .room-settings input[type=checkbox]:checked { background:var(--pine) }
+#room-dialog .room-settings input[type=checkbox]:checked::before { content:"✓"; margin-left:auto }
+#room-dialog .room-setting-volume input { height:36px; accent-color:var(--pine); cursor:pointer }
+#room-dialog .room-setting-volume output { font-size:.95rem }
+#room-dialog .room-settings select { min-width:min(138px,42vw); font-size:.96rem }
+#room-dialog .room-learning-help { font-size:.9rem; line-height:1.45; margin:4px 0 }
+#room-dialog .room-reader { padding:16px; grid-template-columns:52px minmax(0,1fr); align-items:center }
+#room-dialog .room-reader::before {
+  content:""; grid-row:span 2; width:46px; height:46px; border-radius:50%; background-color:#f9c971;
+  background-image:radial-gradient(circle at 50% 34%, #fff8dc 21%, transparent 23%),radial-gradient(circle at 50% 92%,#fff8dc 35%,transparent 37%);
+  box-shadow:inset 0 0 0 2px #7b4c2345,0 2px 0 #b78a50;
+}
+#room-dialog .room-reader-list li:nth-child(2) .room-reader::before { background-color:#82ad93 }
+#room-dialog .room-reader-list li:nth-child(3) .room-reader::before { background-color:#da8162 }
+#room-dialog .room-reader-counts,#room-dialog .room-reader-form label,#room-dialog .room-readers-description { font-size:.96rem }
+#room-dialog .room-reader-list { gap:14px }
+#room-dialog .room-reader-form input { border-radius:15px; min-height:45px; padding:6px 13px }
+#room-dialog .room-collection-picker { display:flex; gap:10px; flex-wrap:wrap; align-items:stretch; margin-bottom:19px }
+#room-dialog .room-collection-picker button { flex:1 1 0; min-width:0; font-size:.94rem; padding:7px; border-radius:16px; text-wrap:balance }
+#room-dialog .room-collection-picker [aria-pressed=true] { color:white; background:var(--pine) }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  #room-dialog button { transition:transform .16s ease,filter .16s ease }
+  #room-dialog button:not(:disabled):hover:not(:active) { transform:translateY(-2px) }
+  #room-dialog .room-answer.is-correct::after { animation:panel-star .38s ease-out }
+}
+@keyframes panel-star {
+  0% { transform:scale(.5) rotate(-30deg) }
+  60% { transform:scale(1.18) rotate(10deg) }
+}
+.is-reduced #room-dialog button,.is-reduced #room-dialog button::after { animation:none; transition:none }
+@media (max-width:740px) {
+  #room-dialog .room-collection-picker button { flex-basis:calc(33% - 9px) }
+  #room-dialog .room-vocab-groups { grid-template-columns:minmax(0,1fr); gap:12px }
+  #room-dialog .room-vocab-group:has(li + li) { grid-row:auto }
+  #room-dialog .room-vocab-item:has(.room-vocab-art) { grid-template-columns:clamp(60px,19vw,106px) minmax(0,1fr) 38px; gap:9px }
+  #room-dialog .room-review-stats { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  #room-dialog .room-review-chapters { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  #room-dialog .room-achievements { grid-template-columns:1fr }
+  #room-dialog .room-reader-form { grid-template-columns:minmax(0,1fr) }
+  #room-dialog .room-reader-form button { justify-self:start }
+  #room-dialog .room-answers { gap:9px }
+  #room-dialog .room-answer-art { height:clamp(125px,27vw,200px) }
+  #room-dialog .room-quiz-progress { font-size:1.3rem; gap:3px }
+}
+@media (max-width:540px) {
+  #room-dialog .room-collection-picker button { flex-basis:calc(50% - 6px) }
+  #room-dialog .room-collection-picker button:lang(zh) { flex-basis:calc(33% - 9px); font-size:.9rem; padding:5px 2px }
+  #room-dialog { padding:4px; border-radius:20px; --pad:11px }
+  #room-dialog #dialog-body { padding-top:7px; padding-bottom:16px }
+  #room-dialog .room-quiz-head { justify-content:center; gap:6px 11px }
+  #room-dialog .room-quiz-listen { min-height:40px; padding:5px 12px; font-size:.91rem }
+  #room-dialog .room-quiz-kicker { font-size:.95rem }
+  #room-dialog .room-answers { grid-template-columns:minmax(0,1fr); gap:11px }
+  #room-dialog .room-answer { grid-template-columns:38% minmax(0,1fr); align-items:center; gap:8px; padding:5px 10px 5px 5px }
+  #room-dialog .room-answer-art { height:clamp(68px,13dvh,135px) }
+  #room-dialog .room-answer:is(.is-correct,.is-wrong)::after { left:7px; top:7px; right:auto; width:26px; height:26px; font-size:1.05rem }
+  #room-dialog .room-quiz-tail { flex-wrap:wrap }
+  #room-dialog .room-quiz-feedback { font-size:.98rem }
+  #room-dialog .room-chapter-name strong { font-size:.98rem }
+  #room-dialog .room-chapter-art { aspect-ratio:1 }
+  #room-dialog .room-results .room-quiz-progress { font-size:2rem }
+  #room-dialog .room-collection-heading small { display:block; margin:4px 0 0 }
+  #room-dialog .room-collection-book { gap:12px }
+  #room-dialog .room-collection-book h3 { font-size:1.2rem }
+  #room-dialog .room-reader { grid-template-columns:36px minmax(0,1fr); padding:12px }
+  #room-dialog .room-reader::before { width:32px; height:32px }
+  #room-dialog .room-pin-list { grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px }
+  #room-dialog .room-pin-list:lang(en),#room-dialog .room-pin-list:lang(fr),#room-dialog .room-pin-list:lang(es) { grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px }
+  #room-dialog .room-stat strong { font-size:1.07rem }
+  #room-dialog .room-stat small { font-size:.8rem }
+}
+@media (max-height:530px) and (min-width:541px) {
+  #room-dialog { --pad:14px; max-height:96dvh; padding:4px }
+  #room-dialog .room-dialog-head { padding-block:4px }
+  #room-dialog #dialog-title { font-size:1.25rem }
+  #room-dialog #dialog-body { padding-block:6px 10px }
+  #room-dialog .room-quiz { gap:8px }
+  #room-dialog .room-quiz h3 { font-size:1.08rem }
+  #room-dialog .room-quiz-listen,#room-dialog .room-quiz-tail button { min-height:36px; padding:5px 12px }
+  #room-dialog .room-answer { padding:5px; gap:6px; font-size:.94rem }
+  #room-dialog .room-answer-art { height:clamp(74px,calc(100dvh - 275px),180px) }
+  #room-dialog .room-quiz-tail { min-height:35px }
+  #room-dialog .room-quiz-feedback { font-size:.94rem }
+}
+/* The later books use landscape spreads. Keep both edges visible. */
+#room-dialog .room-answer-art.is-landscape { aspect-ratio:3/2; height:auto; width:100% }
+@media (min-width:741px) {
+  #room-dialog .room-vocab-group:last-child:has(li + li) { grid-column:1/-1; grid-row:auto }
+  #room-dialog .room-vocab-group:last-child:has(li + li) .room-vocab { grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px }
+}
+@media (max-width:540px) {
+  #room-dialog button.room-answer { padding:5px 10px 5px 5px }
+  #room-dialog .room-answer-art.is-landscape { min-height:65px }
+  #room-dialog .room-quiz-tail button { margin-inline:auto }
+}
+@media (max-height:530px) and (min-width:541px) {
+  #room-dialog .room-answer-art.is-landscape { height:clamp(74px,calc(100dvh - 275px),180px); aspect-ratio:auto }
+  #room-dialog button.room-answer { padding:4px }
+}
+@media (max-height:670px) and (max-width:540px) {
+  #room-dialog .room-quiz { gap:9px }
+  #room-dialog .room-quiz h3 { font-size:1.1rem }
+  #room-dialog .room-quiz-tail { min-height:30px }
+  #room-dialog .room-answer-art { height:clamp(60px,11.4dvh,75px) }
+}
+@media (min-width:741px) and (max-height:910px) {
+  #room-dialog .room-collection-stack { gap:10px }
+  #room-dialog .room-collection-book { grid-template-columns:96px minmax(0,1fr) }
+  #room-dialog .room-collection-cover { width:96px }
+  #room-dialog .room-pin-list canvas { width:66px }
+  #room-dialog .room-achievement { padding:8px 10px }
+  #room-dialog .room-collection-picker { margin-bottom:13px }
+}
+#room-dialog .room-classic-title {
+  text-align:center; border-top:1px solid #d5bd94;
+  margin:12px 0 0; padding-top:14px; font:700 1.12rem var(--serif);
+}
+
+/* Children can read the explanation at their own pace. Keep the next step
+   in the scrollport even when a longer translation takes several lines. */
+#room-dialog .room-quiz-tail { gap:12px; text-wrap:pretty }
+#room-dialog .room-quiz.is-answered .room-quiz-tail {
+  position:sticky; bottom:-1px; z-index:2; padding:10px 12px 12px;
+  border-radius:15px; border:1px solid #bdd0a0; background:#f2f8da;
+  box-shadow:0 -4px 14px #8a622318;
+}
+#room-dialog .room-quiz-message { min-width:0; display:grid; gap:3px; text-align:center }
+#room-dialog .room-quiz-feedback { min-height:0; line-height:1.48 }
+#room-dialog .room-quiz-tail .room-primary { min-height:46px; padding-inline:21px }
+#room-dialog .room-quiz-tail .room-primary::after { content:" ›"; font-size:1.14em }
+#room-dialog .room-quiz-sound-status { font-size:.9rem; color:#913326 }
+#room-dialog .room-quiz-sound-status:empty { display:none }
+#room-dialog .room-quiz-head .room-quiz-listen { min-inline-size:100px; justify-content:center; min-height:44px }
+#room-dialog .room-quiz-head .room-quiz-listen.is-playing {
+  background:linear-gradient(#5e8567,#356147); box-shadow:inset 0 2px 0 #c8d698,0 2px 0 #234432;
+}
+#room-dialog .room-quiz-listen.is-playing svg { fill:#fff0be }
+#room-dialog .room-quiz-listen.is-playing .room-quiz-audio-progress { background:#16412e; height:5px }
+#room-dialog .room-quiz-audio-progress::-moz-progress-bar { background:#ffe78b }
+#room-dialog .room-quiz.has-mistake .room-answer.is-correct::after { content:"✓"; background:var(--pine); color:#fff }
+#room-dialog .room-answer:disabled:not(.is-correct,.is-wrong) { opacity:.66 }
+#room-dialog .room-results .room-final-actions { margin-top:12px }
+#room-dialog .room-quiz-recap { margin-top:16px; width:100%; text-align:start }
+#room-dialog .room-quiz-recap summary { cursor:pointer; font-weight:650; color:var(--pine); padding:12px 8px; text-align:center }
+#room-dialog .room-quiz-recap section { border-top:1px solid #c3904959; padding:12px 5px }
+#room-dialog .room-quiz-recap h4 { font-size:1.05rem; margin:0 0 5px }
+#room-dialog .room-quiz-recap p { color:var(--pine); line-height:1.6; margin:0 }
+#room-dialog .room-vocab-tip { margin:0 0 0 auto; color:var(--room-muted); font-size:.95rem }
+#room-dialog .room-vocab-jump { width:auto; flex:0 0 auto; padding:5px 12px; font-size:.88rem; min-height:44px }
+#room-dialog .room-vocab-jump span { font-weight:600 }
+#room-dialog .room-vocab-group-head h3 { text-wrap:pretty }
+#room-dialog .room-vocab-item.is-waiting .room-vocab-play { opacity:.65 }
+#room-dialog .room-vocab-item.has-audio-error .room-vocab-play::after {
+  content:"!"; position:absolute; right:-6px; top:-6px; width:20px; border-radius:50%; text-align:center;
+  color:#88352a; background:#ffefae; font-size:.94rem; line-height:20px; font-weight:900;
+}
+#room-dialog .room-settings label { cursor:pointer }
+#room-dialog .room-settings input[type=range] { min-height:44px }
+#room-dialog .room-settings input[type=checkbox] { display:flex; flex-shrink:0 }
+#room-dialog .room-settings select { cursor:pointer; font-size:1rem }
+#room-dialog .room-chapter { scroll-margin-block:9px }
+#room-dialog .room-chapter:focus-visible { outline-color:#9b402a }
+#room-dialog .room-chapter[aria-current] .room-chapter-status { font-weight:700 }
+@media (max-width:740px) {
+  #room-dialog .room-vocab-tip { font-size:.9rem; margin:0 }
+  #room-dialog .room-vocab-languages { flex-basis:100% }
+  #room-dialog .room-vocab-languages button { flex:1; padding-inline:9px }
+  #room-dialog .room-vocab-jump { padding-inline:9px; max-width:43% }
+  #room-dialog .room-vocab-text small { font-size:.9rem }
+  #room-dialog .room-vocab-group-head h3 { font-size:1.03rem }
+  #room-dialog .room-quiz-tail .room-primary { font-size:1rem; min-height:44px; padding:7px 15px }
+}
+@media (max-width:540px) {
+  #room-dialog .room-quiz-tail { gap:6px }
+  #room-dialog .room-quiz.is-answered .room-quiz-tail { padding:8px 7px 10px; flex-direction:column }
+  #room-dialog .room-quiz-tail .room-primary { width:min(220px,100%) }
+  #room-dialog .room-settings .room-setting-volume { display:grid; grid-template-columns:minmax(0,1fr); gap:0; padding:7px 0 0 }
+  #room-dialog .room-setting-volume > span { width:100%; gap:15px }
+  #room-dialog .room-settings .room-setting-volume input { width:100%; min-width:0; margin:0 }
+  #room-dialog .room-settings select { max-width:51vw; min-width:min(134px,48vw); padding-inline:11px }
+  #room-dialog .room-chapter-name { padding-inline:0; text-wrap:balance }
+  #room-dialog .room-chapter-art { aspect-ratio:1.3 }
+  #room-dialog .room-chapter-status { font-size:.86rem }
+  #room-dialog .room-settings .room-final-actions button { width:100% }
+}
+@media (max-width:375px) {
+  #room-dialog .room-vocab-item:has(.room-vocab-art) { grid-template-columns:56px minmax(0,1fr) 36px; gap:8px }
+  #room-dialog .room-vocab-tip { flex-basis:100% }
+  #room-dialog .room-quiz-head { gap:5px 10px }
+  #room-dialog .room-quiz-kicker { font-size:.88rem }
+  #room-dialog .room-quiz-progress { font-size:1.13rem; gap:1px }
+  #room-dialog .room-quiz h3 { font-size:1.1rem }
+  #room-dialog .room-quiz-feedback { font-size:.94rem }
+  #room-dialog .room-results .room-final-actions { display:grid; width:100% }
+}
+@media (max-height:530px) {
+  #room-dialog .room-quiz.is-answered .room-quiz-tail { flex-wrap:nowrap; flex-direction:row; gap:8px; padding:5px 8px 7px }
+  #room-dialog .room-quiz-tail .room-primary { padding:5px 12px; width:auto }
+  #room-dialog .room-quiz-feedback { font-size:.93rem; line-height:1.35 }
+}
+@media (forced-colors:active) {
+  #room-dialog .room-settings input[type=checkbox] { appearance:auto }
+  #room-dialog .room-settings input[type=checkbox]::before { content:none }
+  #room-dialog .room-quiz-progress .correct { color:Highlight; -webkit-text-stroke:0 }
+}
+/* Reserving the width of “hear question” keeps the pictures still while
+   the control alternates between replay and stop. */
+#room-dialog .room-quiz-head .room-quiz-listen:lang(zh) { min-width:118px }
+#room-dialog .room-quiz-head .room-quiz-listen:lang(ja) { min-width:166px }
+#room-dialog .room-quiz-head .room-quiz-listen:is(:lang(en),:lang(fr),:lang(es)) { min-width:min(244px,100%) }
+@media (min-width:541px) and (max-height:530px) {
+  #room-dialog .room-quiz-head .room-quiz-listen:is(:lang(en),:lang(fr),:lang(es)) { min-width:201px; font-size:.86rem }
+  #room-dialog .room-quiz-head .room-quiz-listen { min-height:40px }
+  #room-dialog .room-quiz-head { gap:4px }
+  #room-dialog .room-quiz-kicker { font-size:.87rem }
+  #room-dialog .room-quiz-progress { gap:1px; font-size:1.28rem }
+  #room-dialog .room-quiz { gap:6px }
+  #room-dialog .room-answers { gap:8px }
+}
+@media (max-width:540px) and (max-height:700px) {
+  #room-dialog .room-quiz.is-answered .room-answer-art { height:clamp(48px,9dvh,62px); min-height:0; aspect-ratio:auto }
+  #room-dialog .room-quiz.is-answered .room-answers { gap:8px }
+  #room-dialog .room-quiz.is-answered .room-quiz-tail { padding-block:6px 9px }
+}
+@media (max-height:400px) and (min-width:541px) {
+  #room-dialog .room-quiz.is-answered .room-answer-art { height:clamp(48px,calc(100dvh - 280px),90px); min-height:0 }
+  #room-dialog .room-quiz.is-answered .room-answer { font-size:.87rem; line-height:1.15; gap:4px }
+  #room-dialog .room-quiz .room-answer:is(.is-correct,.is-wrong)::after { width:24px; height:24px; font-size:1rem; top:6px; right:6px }
+}
+@media (min-height:680px) {
+  #room-dialog .room-vocab-header {
+    position:sticky; top:-10px; z-index:3; padding:9px 0 11px; background:#fff6df;
+    box-shadow:0 6px 8px -8px #5f3b1e70;
+  }
+  #room-dialog .room-vocab-group button { scroll-margin-top:84px }
+  #room-dialog .room-phrasebook:has(.room-vocab-languages) .room-vocab-group button { scroll-margin-top:145px }
+}
+#room-dialog .room-quiz-recap summary:focus-visible { outline:3px solid var(--pine); outline-offset:-2px }
+#room-dialog .room-quiz-recap summary { border-radius:14px; -webkit-tap-highlight-color:transparent; background:#f6e7c4 }

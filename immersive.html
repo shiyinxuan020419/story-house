@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#25362d">
+  <title>立体故事屋 · 我的书架</title>
+  <link rel="icon" href="./book/media/cover.webp" type="image/webp">
+  <link rel="stylesheet" href="./css/site.css">
+  <link rel="stylesheet" href="./css/reader.css">
+  <link rel="stylesheet" href="./css/editor.css">
+  <link rel="stylesheet" href="./css/immersive.css?v=20261214.4">
+  <link rel="stylesheet" href="./css/reading-room.css">
+  <link rel="stylesheet" href="./css/panels.css">
+  <link rel="stylesheet" href="./css/shelf.css">
+  <link rel="stylesheet" href="./css/illustrated-stage.css">
+</head>
+<body class="room">
+  <main id="immersive">
+    <canvas class="room-canvas" id="room-canvas" aria-hidden="true"></canvas>
+    <header class="room-bar">
+      <div class="room-brand"><span class="room-stamp" aria-hidden="true">书</span><span class="room-brand-name" data-copy="brand">立体故事屋</span>
+        <button type="button" class="room-counters" data-action="collection" id="room-counters" aria-label="收藏进度"></button>
+      </div>
+      <nav class="room-tools" aria-label="阅读工具" data-aria="tools">
+        <button type="button" data-action="music" aria-pressed="false"><span class="room-symbol" aria-hidden="true">♪</span><span data-copy="music">配乐</span></button>
+        <button type="button" data-action="zoom" aria-pressed="false" hidden><span class="room-lens" aria-hidden="true"></span><span id="zoom-label">看近一点</span></button>
+        <button type="button" data-action="language" aria-haspopup="dialog" aria-controls="room-dialog" aria-expanded="false">
+          <svg class="enamel" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="#57422c" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5">
+            <circle cx="14" cy="14" r="11.4" fill="#8dd1cf"/>
+            <path d="M4 9h20M3 15h22M14 3c-6 5-7 15 0 22 7-7 6-17 0-22Z" stroke="#327972" stroke-width="1.2"/>
+            <path d="M6 11q2-5 7-5" stroke="#fff9ce" stroke-width="2"/>
+            <path d="M12 14h15a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-8l-5 3v-3h-2a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3Z" fill="#fff0ba"/>
+            <text id="language-mark" x="19.5" y="25.5" text-anchor="middle" fill="#693421" stroke="none">中</text>
+          </svg>
+        </button>
+        <button type="button" data-action="readers" aria-haspopup="dialog"><span class="room-profile-icon" aria-hidden="true"></span><span data-copy="readers">读者</span></button>
+        <button type="button" data-action="settings"><span class="room-symbol room-fine" aria-hidden="true">⚙</span><span data-copy="settings">设置</span></button>
+      </nav>
+    </header>
+
+    <section class="room-loading" id="room-loading" role="status">
+      <div class="room-loader" aria-hidden="true"></div>
+      <p id="room-loading-text">正在打开书房…</p>
+      <a href="./classic.html" data-action="classic" data-copy="classic">打开普通绘本</a>
+    </section>
+
+    <section class="room-shelf" id="shelf" hidden aria-label="书架" data-aria="shelf">
+      <header class="room-shelf-caption">
+        <h1 id="shelf-title">我的书架</h1>
+        <p data-copy="shelf">选一本开始读</p>
+      </header>
+      <div class="room-shelf-row">
+        <button type="button" class="room-round" data-action="browse-prev" aria-label="上一本书" data-aria="previousEdition">‹</button>
+        <div class="room-editions" id="editions"></div>
+        <button type="button" class="room-round" data-action="browse-next" aria-label="下一本书" data-aria="nextEdition">›</button>
+        <div id="edition-positions" class="room-edition-positions" role="group" data-aria="editionPositions" aria-label="选择书架位置"></div>
+      </div>
+    </section>
+
+    <button class="room-transfer-cancel" type="button" data-action="cancel-transfer" data-copy="back" hidden>回书架</button>
+    <section class="room-intro room-paper" id="intro" hidden aria-labelledby="intro-title">
+      <span class="room-paper-mark" aria-hidden="true"></span>
+      <p class="room-eyebrow" data-copy="tale">中国寓言</p>
+      <h1 id="intro-title">我的书架</h1>
+      <p id="intro-blurb"></p>
+      <div class="room-intro-progress is-idle" id="intro-progress" aria-hidden="true">
+        <progress id="opening-progress" max="3" value="0" data-aria="preparingBook" aria-label="准备绘本"></progress>
+        <span id="opening-status" role="status"></span>
+      </div>
+      <div class="room-intro-actions">
+        <button class="room-primary" type="button" data-action="open" data-copy="open">打开绘本</button>
+        <button type="button" data-action="resume" hidden data-copy="resume">继续读</button>
+        <button type="button" data-action="close" data-copy="back">回书架</button>
+      </div>
+    </section>
+
+    <section class="room-reading" id="reading" hidden>
+      <div class="room-progress" id="reading-progress" aria-label="阅读进度" data-aria="progress">
+        <span class="room-count" id="page-count"></span><div class="room-stars" id="stars"></div>
+      </div>
+      <button type="button" class="room-bookmark" data-action="bookmark" aria-haspopup="dialog">
+        <span id="bookmark-count" class="room-bookmark-count" aria-hidden="true"></span>
+        <span class="room-bookmark-rule" aria-hidden="true"></span>
+        <span id="bookmark-page" class="room-bookmark-page" aria-hidden="true"></span>
+      </button>
+      <article class="room-story room-paper" id="story-card" aria-labelledby="page-title">
+        <button class="room-card-zoom" type="button" data-action="card" aria-label="放大正文" data-aria="cardZoom" aria-pressed="false"><span class="room-lens" aria-hidden="true"></span></button>
+        <p class="room-eyebrow" id="page-kicker"></p>
+        <h1 id="page-title" tabindex="-1"></h1>
+        <div class="room-script" id="page-script"></div>
+        <p class="room-reading-help" data-copy="readingHelp">点词听发音，点正文卡放大</p>
+        <section id="page-exploration" class="room-exploration" hidden></section>
+        <div class="room-card-actions">
+          <button type="button" data-action="done" data-copy="done" hidden>读完了</button>
+        </div>
+        <div class="room-final-actions" id="ending-actions" hidden>
+          <button type="button" class="room-primary" data-action="quiz" data-copy="quiz">开始闯关</button>
+          <button type="button" data-action="review" data-copy="review">回顾收获</button>
+          <button type="button" data-action="again" data-copy="again">再读一遍</button>
+        </div>
+      </article>
+
+      <div class="room-transport" aria-label="阅读控制" data-aria="transport">
+        <button type="button" data-action="close" data-copy="closeBook">合书</button>
+        <div class="room-modes" role="group" aria-label="阅读方式" data-aria="modeLabel">
+          <button type="button" data-action="mode-listen" aria-pressed="true" data-copy="listenMode">听故事</button>
+          <button type="button" data-action="mode-self" aria-pressed="false" data-copy="selfMode">我自己读</button>
+        </div>
+        <div class="room-play-row">
+          <button type="button" data-action="previous" class="room-round" aria-label="上一页" data-aria="previous">‹</button>
+          <button type="button" data-action="narrate" class="room-listen room-primary"><span class="room-play-mark" aria-hidden="true">▶</span><span id="narrate-label">听这一页</span></button>
+          <button type="button" data-action="next" class="room-round" aria-label="下一页" data-aria="next">›</button>
+        </div>
+        <div class="room-read-tools">
+          <button type="button" data-action="chapters" data-copy="chapters" aria-haspopup="dialog">目录</button>
+          <button type="button" data-action="words" data-copy="words">词汇本</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="hit-caption" class="room-hit-caption" role="status" hidden></div>
+    <div id="hit-hover" class="room-hit-hover" aria-hidden="true" hidden></div>
+    <div id="shelf-label" class="room-hit-hover room-shelf-label" aria-hidden="true" hidden></div>
+    <div id="word-detail" class="room-word-detail room-paper" hidden></div>
+    <div id="scene-word" class="room-scene-word" aria-hidden="true" hidden></div>
+    <div id="room-announcement" class="room-visually-hidden" role="status" aria-live="polite"></div>
+
+    <dialog id="room-dialog" class="room-dialog" aria-labelledby="dialog-title">
+      <div class="room-dialog-head">
+        <h2 id="dialog-title"></h2>
+        <button class="room-round" data-action="dismiss" type="button" data-aria="dismiss" aria-label="关闭">×</button>
+      </div>
+      <div id="dialog-body"></div>
+    </dialog>
+  </main>
+  <section id="classic-section" hidden>
+    <header class="room-classic-bar">
+      <button type="button" id="classic-return">返回立体绘本</button>
+      <button type="button" id="classic-edit">编辑绘本</button>
+    </header>
+    <div id="classic-reader"></div>
+    <div id="classic-editor" hidden></div>
+  </section>
+  <script type="module" src="./js/immersive.js?v=20261214.7" id="immersive-entry"></script>
+  <script>
+    (() => {
+      const entry = document.querySelector("#immersive-entry");
+      const loading = document.querySelector("#room-loading");
+      const message = document.querySelector("#room-loading-text");
+      if (!entry) return;
+      const recover = () => {
+        if (!loading.hidden) message.textContent = "书房暂时打不开，请刷新或打开普通绘本。";
+      };
+      if (location.protocol === "file:") {
+        message.textContent = "请从浏览器链接打开，或双击立体绘本离线版。";
+        return;
+      }
+      entry.addEventListener("error", recover, { once: true });
+      setTimeout(recover, 18000);
+    })();
+  </script>
+</body>
+</html>

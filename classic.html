@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4eee3">
+  <meta name="description" content="翻开《守株待兔》，读一读农夫和树桩的故事。一本可以自己翻页、听故事、换插图的中文绘本。">
+  <title>守株待兔 · 有声绘本</title>
+  <link rel="icon" href="./book/media/cover.webp" type="image/webp">
+  <link rel="stylesheet" href="./css/site.css">
+  <link rel="stylesheet" href="./css/reader.css">
+  <link rel="stylesheet" href="./css/editor.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" style="color:inherit;text-decoration:none" id="home-link" href="./immersive.html">
+        <span class="site-seal" aria-hidden="true">寓</span>
+        <span>返回书架</span>
+      </a>
+      <button type="button" id="editor-toggle" class="site-action" aria-controls="editor" disabled>
+        <span class="site-pencil" aria-hidden="true"></span><span id="editor-toggle-text">编辑绘本</span>
+      </button>
+    </div>
+  </header>
+  <main class="site-main">
+    <div id="boot-status" class="site-loading" role="status">
+      <p id="boot-message">正在打开绘本…</p>
+      <p id="boot-help"><a id="online-book" href="./immersive.html">返回立体故事屋</a></p>
+    </div>
+    <div id="reader" hidden></div>
+    <div id="editor" hidden></div>
+  </main>
+  <footer class="site-footer">
+    <a href="https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/KS1_01.pdf#page=1" target="_blank" rel="noopener noreferrer">据《韩非子·五蠹》改编</a>
+  </footer>
+  <script type="module" id="reader-entry" src="./js/main.js"></script>
+  <script>
+    (() => {
+      const entry = document.querySelector("#reader-entry");
+      const message = document.querySelector("#boot-message");
+      const status = document.querySelector("#boot-status");
+      if (!entry) return;
+      if (location.protocol === "file:" && !globalThis.picturebookStandalone) {
+        message.textContent = "这是网页源码。请返回立体故事屋，或双击单文件离线版。";
+        return;
+      }
+      const showLoadError = () => {
+        if (!status.hidden && message.textContent === "正在打开绘本…") {
+          message.textContent = "绘本暂时没能打开。请刷新页面，或用下面的链接重试。";
+        }
+      };
+      entry.addEventListener("error", showLoadError, { once: true });
+      setTimeout(showLoadError, 12000);
+    })();
+  </script>
+</body>
+</html>
